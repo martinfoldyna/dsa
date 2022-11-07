@@ -1,0 +1,64 @@
+import Link from 'next/link';
+
+import { Button, OrderedList, ThreeDimension } from 'modules/ui';
+
+import * as Styled from './RealEstateLists.styles';
+
+const sections = [
+    {
+        title: 'Nákup nemovitostí',
+        items: [
+            { title: 'Konzultace výběru vhodné nemovitosti' },
+            { title: 'Komunikace s realitním agentem a bankou' },
+            { title: 'Vyřízení veškeré administrativy spojené s koupí a převodem nemovitosti' },
+            { title: 'Výběr vhodného financování, vyřízení hypotéčního úvěru' },
+            { title: 'Pomoc při výběru vhodného dodavatele pro rekonstrukci nebo výstavbu nemovitosti' },
+        ],
+    },
+    {
+        title: 'Prodej nemovitosti',
+        items: [
+            { title: 'Stanovení strategie a ceny' },
+            {
+                title: (
+                    <span>
+                        Příprava prezentace nemovitosti <br /> (foto, 3D prohlídky, půdorysy)
+                    </span>
+                ),
+                buttonHref: 'https://my.matterport.com/show/?m=Uay42B9zUmA',
+            },
+            { title: 'Samotná prezentace a komunikace se zájemci' },
+            { title: 'Smluvní dokumentace' },
+            { title: 'Administrativa ( Katastr, předávací protokol, daně)' },
+        ],
+    },
+];
+
+export const RealEstateLists = () => (
+    <Styled.Container>
+        {sections.map(section => (
+            <div key={section.title}>
+                <Styled.TitleContainer>
+                    <Styled.SectionTitle>S čím pomáháme</Styled.SectionTitle>
+                    <Styled.TitlePill>{section.title}</Styled.TitlePill>
+                </Styled.TitleContainer>
+                <OrderedList.List>
+                    {section.items.map((item, index) => (
+                        <OrderedList.ListItem key={`${section.title}_${index}`}>
+                            {item.title}
+                            {item.buttonHref && (
+                                <Styled.LinkContainer>
+                                    <Link href={item.buttonHref} passHref>
+                                        <Button type="outline" icon={<ThreeDimension />}>
+                                            Zobrazit 3D prohlídku
+                                        </Button>
+                                    </Link>
+                                </Styled.LinkContainer>
+                            )}
+                        </OrderedList.ListItem>
+                    ))}
+                </OrderedList.List>
+            </div>
+        ))}
+    </Styled.Container>
+);

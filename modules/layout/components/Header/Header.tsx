@@ -1,0 +1,37 @@
+import { useState } from 'react';
+import Link from 'next/link';
+
+import { Button, Hamburger } from 'modules/ui';
+
+import { MobileNavigation } from '../MobileNavigation';
+import { navigationItems } from '../../constants';
+import * as Styled from './Header.styles';
+
+interface HeaderProps {}
+
+export const Header = ({}: HeaderProps) => {
+    const [openMenu, setOpenMenu] = useState(false);
+
+    return (
+        <Styled.Container>
+            <Styled.Logo />
+            <Styled.ContentContainer>
+                <Styled.LinksContainer>
+                    {navigationItems.map(link => (
+                        <Styled.Link href={link.href} key={link.href}>
+                            {link.title}
+                        </Styled.Link>
+                    ))}
+                </Styled.LinksContainer>
+                {/* TODO: Fix me */}
+                <Link href="#">
+                    <Button type="secondary">Klientské centrum</Button>
+                </Link>
+            </Styled.ContentContainer>
+            <Styled.MobileContentContainer>
+                <Hamburger onClick={() => setOpenMenu(true)} />
+                {openMenu && <MobileNavigation close={() => setOpenMenu(false)} />}
+            </Styled.MobileContentContainer>
+        </Styled.Container>
+    );
+};

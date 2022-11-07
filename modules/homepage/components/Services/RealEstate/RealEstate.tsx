@@ -1,8 +1,8 @@
 import realEstateImage from 'public/realestate.png';
 
-import { Button, Calc, SectionTitleHighlighted, StripesPattern } from 'modules/ui';
+import { Button, Calc, SectionTitleHighlighted } from 'modules/ui';
 
-import * as Styled from './RealEstate.styles';
+import * as Styled from '../ServicesSection';
 import { Image } from 'modules/ui/components/Image';
 
 export const RealEstate = () => (
@@ -17,12 +17,18 @@ export const RealEstate = () => (
                     Poskytujeme kompletní servis týkající se koupě, financování a prodeje nemovitosti.
                 </Styled.Description>
                 <Styled.ButtonsContainer>
-                    <Button type="secondary" icon={<Calc />}>
-                        Realitní kalkulačka
-                    </Button>
-                    <Button type="secondary" icon={<Calc />}>
-                        Hypoteční kalkulačka
-                    </Button>
+                    <div>
+                        <Styled.ButtonLabel>Kolik investovat/spořit?</Styled.ButtonLabel>
+                        <Button type="secondary" icon={<Calc />}>
+                            Realitní kalkulačka
+                        </Button>
+                    </div>
+                    <div>
+                        <Styled.ButtonLabel>Jak si vytvořit rentu?</Styled.ButtonLabel>
+                        <Button type="secondary" icon={<Calc />}>
+                            Hypoteční kalkulačka
+                        </Button>
+                    </div>
                 </Styled.ButtonsContainer>
             </Styled.TextContent>
             <Styled.ImageContainer>

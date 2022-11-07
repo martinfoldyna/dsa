@@ -11,4 +11,5 @@ export * from './Phone';
 export * from './RecordVoice';
 export * from './Star';
 export * from './StripesPattern';
+export * from './BarChart';
 export * from './3D';

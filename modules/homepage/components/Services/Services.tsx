@@ -2,6 +2,10 @@ import { SectionTitle, SectionTitleHighlighted } from 'modules/ui';
 import * as Styled from './Services.styles';
 import { RealEstate } from './RealEstate';
 import { RealEstateLists } from './RealEstateLists';
+import { Investments } from './Investments';
+import { InvestmentsList } from './InvestmentsList';
+import { Assets } from './Assets';
+import { AssetsList } from './AssetsList';
 
 export const Services = () => (
     <Styled.Section>
@@ -16,5 +20,9 @@ export const Services = () => (
         </Styled.Description>
         <RealEstate />
         <RealEstateLists />
+        <Investments />
+        <InvestmentsList />
+        <Assets />
+        <AssetsList />
     </Styled.Section>
 );

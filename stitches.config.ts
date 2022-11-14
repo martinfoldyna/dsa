@@ -4,6 +4,7 @@ export const { styled, css, globalCss, keyframes, getCssText, theme, createTheme
     theme: {
         colors: {
             text: '#111111',
+            secondaryText: '#4A4A4A',
             blueDarken: '#002365',
             blue: '#012B7B',
             blueSecondary: '#3E6ABD',
@@ -11,10 +12,13 @@ export const { styled, css, globalCss, keyframes, getCssText, theme, createTheme
             fadedBlue: '#E7ECF8CC',
             fadedBlueBackground: '#EEF4FF',
             fadedBlueBorder: '#ECF0F9',
+            lightBlueBorder: '#CADBFD',
             white: '#FFFFFF',
             white20: '#FFFFFF33',
             separator: '#F0F0F0',
             tertiary: '#F8F8F899',
+            formPlaceholderText: '#A4A4A4',
+            checkboxBorder: '#E0E0E0',
             lightBlueGradient: 'linear-gradient(261.28deg, #FFFFFF -12.42%, #FBFDFF 11.35%, #EDF3FF 70.49%)',
             lightTealGradient: 'linear-gradient(261.94deg, #FFFFFF -93.75%, #EDF3FF 49.14%)',
         },
@@ -26,7 +30,7 @@ export const { styled, css, globalCss, keyframes, getCssText, theme, createTheme
             maxContentWidth: '1041px',
         },
         space: {
-            mobileContentSidePadding: '0 1.125rem',
+            mobileContentSidePadding: '0 1.5rem',
         },
     },
     media: {

@@ -1,33 +1,19 @@
-import React, { useCallback, useEffect, useState } from 'react';
-import useEmblaCarousel from 'embla-carousel-react';
+import React from 'react';
 
-import { SectionTitle, SectionTitleHighlighted, Carousel } from 'modules/ui';
+import { SectionTitleHighlighted, Carousel } from 'modules/ui';
 import { config } from 'stitches.config';
 
 import { advantageItems } from '../../constants';
 import { AdvantageCard } from './AdvantageCard';
 import * as Styled from './WhyUs.styles';
+import { useEmbla } from '../../../hooks';
 
 export const WhyUs = () => {
-    const [selectedIndex, setSelectedIndex] = useState(0);
-
-    const [emblaRef, embla] = useEmblaCarousel({
+    const { emblaRef, scrollTo, selectedIndex } = useEmbla({
         slidesToScroll: 1,
         align: 'center',
         breakpoints: { [config.media.md]: { active: false } },
     });
-
-    const onSelect = useCallback(() => {
-        if (!embla) return;
-        setSelectedIndex(embla.selectedScrollSnap());
-    }, [embla]);
-
-    const scrollTo = useCallback((index: number) => embla && embla.scrollTo(index), [embla]);
-
-    useEffect(() => {
-        if (!embla) return;
-        embla.on('select', onSelect);
-    }, [embla, onSelect]);
 
     return (
         <Styled.Section>

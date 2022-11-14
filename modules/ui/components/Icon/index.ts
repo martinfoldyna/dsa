@@ -13,3 +13,8 @@ export * from './Star';
 export * from './StripesPattern';
 export * from './BarChart';
 export * from './3D';
+export * from './Checkmark';
+export * from './LinkedIn';
+export * from './QuoteMark';
+export * from './LeftChevron';
+export * from './RightChevron';

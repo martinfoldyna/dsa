@@ -1,13 +1,20 @@
 import type { AppProps } from 'next/app';
+import { Poppins } from '@next/font/google';
 
 import 'normalize.css/normalize.css';
 
 import { globalStyles } from 'styles/global';
 
+const poppins = Poppins({ weight: '400' });
+
 function MyApp({ Component, pageProps }: AppProps) {
     globalStyles();
 
-    return <Component {...pageProps} />;
+    return (
+        <main className={poppins.className}>
+            <Component {...pageProps} />
+        </main>
+    );
 }
 
 export default MyApp;

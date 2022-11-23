@@ -6,7 +6,7 @@ import 'mapbox-gl/dist/mapbox-gl.css';
 
 import { globalStyles } from 'styles/global';
 
-const poppins = Poppins({ weight: '400' });
+const poppins = Poppins({ weight: '400', subsets: ['latin-ext'] });
 
 function MyApp({ Component, pageProps }: AppProps) {
     globalStyles();

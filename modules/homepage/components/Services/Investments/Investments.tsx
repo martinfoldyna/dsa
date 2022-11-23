@@ -1,6 +1,8 @@
 import * as Styled from './Investments.styles';
-import { Button, Calc, SectionTitleHighlighted, Image, BarChart } from 'modules/ui';
+import { SectionTitleHighlighted, Image } from 'modules/ui';
 import investmentsImage from 'public/investments.png';
+import { SavingCalcDialog } from './SavingCalcDialog';
+import { RentCalcDialog } from './RentCalcDialog';
 
 export const Investments = () => (
     <Styled.Container>
@@ -22,15 +24,11 @@ export const Investments = () => (
                 <Styled.ButtonsContainer>
                     <div>
                         <Styled.ButtonLabel>Kolik investovat/spořit?</Styled.ButtonLabel>
-                        <Button type="secondary" icon={<BarChart />}>
-                            Spořící kalkulačka
-                        </Button>
+                        <SavingCalcDialog />
                     </div>
                     <div>
                         <Styled.ButtonLabel>Jak si vytvořit rentu?</Styled.ButtonLabel>
-                        <Button type="secondary" icon={<Calc />}>
-                            Kalkulačka renty
-                        </Button>
+                        <RentCalcDialog />
                     </div>
                 </Styled.ButtonsContainer>
             </div>

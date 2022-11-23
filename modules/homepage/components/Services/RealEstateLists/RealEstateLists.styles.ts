@@ -3,7 +3,7 @@ import { Typography } from 'modules/ui';
 
 export const Container = styled('div', {
     display: 'grid',
-    maxWidth: 1040,
+    maxWidth: 1088,
     padding: '$mobileContentSidePadding',
     gap: '2rem',
     margin: '3rem 0 0',

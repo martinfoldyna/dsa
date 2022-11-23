@@ -34,7 +34,7 @@ export const FooterCopy = () => (
                     </span>
                 </Styled.Text>
             </Styled.ContentContainer>
-            <Styled.Copy>© DSAktiv 2022 | Made by Monium</Styled.Copy>
+            <Styled.Copy>&copy; DSAktiv 2022 | Made by Monium</Styled.Copy>
         </Styled.Content>
     </Styled.Container>
 );

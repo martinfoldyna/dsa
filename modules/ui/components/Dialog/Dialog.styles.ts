@@ -1,0 +1,33 @@
+import { styled } from 'stitches.config';
+
+import * as RadixDialog from '@radix-ui/react-dialog';
+import { DialogClose } from './DialogClose';
+
+export * from '@radix-ui/react-dialog';
+
+export const Overlay = styled(RadixDialog.Overlay, {
+    backgroundColor: '$dialogBackdrop',
+    position: 'fixed',
+    inset: 0,
+});
+
+export const Content = styled(RadixDialog.Content, {
+    backgroundColor: '$white',
+    position: 'fixed',
+    inset: 0,
+    minHeight: '100vh',
+
+    '@md': {
+        backgroundColor: '$white',
+        position: 'fixed',
+        top: '50%',
+        left: '50%',
+        transform: 'translate(-50%, -50%)',
+
+        width: '100%',
+        maxWidth: 700,
+        minHeight: 400,
+    },
+});
+
+export const Close = DialogClose;

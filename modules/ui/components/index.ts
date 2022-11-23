@@ -5,3 +5,6 @@ export * from './SectionTitle';
 export * from './Carousel';
 export * from './OrderedList';
 export * from './Image';
+export * from './Dialog';
+export * from './AlertDialog';
+export * from './Iframe';

@@ -1,5 +1,8 @@
 import { Button, SectionTitleHighlighted } from 'modules/ui';
 
+import fileDesktopImage from 'public/fileDesktop.png';
+import fileDesktopImageMobile from 'public/fileDesktopMobile.png';
+
 import * as Styled from './OnlineFile.styles';
 
 export const OnlineFile = () => (
@@ -18,7 +21,8 @@ export const OnlineFile = () => (
             <Button>Přejít do klientského centra</Button>
         </Styled.ContentContainer>
         <Styled.ImageContainer>
-            {/*<Styled.Image src={fileDesktopImage} alt="Notebook a modré pozadí" />*/}
+            <Styled.DesktopImage src={fileDesktopImage} alt="Notebook a modré pozadí" />
+            <Styled.MobileImage src={fileDesktopImageMobile} fill alt="Notebook a modré pozadí" />
         </Styled.ImageContainer>
     </Styled.Card>
 );

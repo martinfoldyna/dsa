@@ -1,7 +1,7 @@
 import * as Portal from '@radix-ui/react-portal';
 import { Fragment } from 'react';
 
-import { Button, Close } from 'modules/ui';
+import { Button, CloseIcon } from 'modules/ui';
 
 import { navigationItems } from '../../constants';
 import * as Styled from './MobileNavigation.styles';
@@ -16,7 +16,7 @@ export const MobileNavigation = ({ close }: MobileNavigationProps) => (
         <Styled.Container>
             <Styled.Header>
                 <Styled.Logo currentColor />
-                <Close onClick={close} />
+                <CloseIcon onClick={close} />
             </Styled.Header>
             <Styled.Separator />
             <Styled.LinksContainer>

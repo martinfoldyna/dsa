@@ -1,3 +1,5 @@
+import NextLink from 'next/link';
+
 import { styled } from 'stitches.config';
 import { Checkmark as CheckmarkIcon } from 'modules/ui';
 
@@ -61,13 +63,12 @@ export const Checkmark = styled(CheckmarkIcon, {
     position: 'absolute',
     top: 0,
     left: 0,
+    zIndex: 2,
 });
 
-export const CheckboxLabel = styled('label', {
+export const FormItem = styled('div', {
     display: 'flex',
     alignItems: 'flex-start',
-    fontSize: '0.75rem',
-    lineHeight: '1rem',
     marginBottom: '2.5rem',
 
     '@md': {
@@ -75,11 +76,21 @@ export const CheckboxLabel = styled('label', {
         marginBottom: 0,
     },
 });
+
+export const CheckboxLabel = styled('label', {
+    fontSize: '0.75rem',
+    lineHeight: '1rem',
+    position: 'relative',
+    display: 'flex',
+    cursor: 'pointer',
+});
+
 export const Checkbox = styled('input', {
     marginRight: '0.5rem',
     border: '1px solid $checkboxBorder',
     borderRadius: 0,
 
+    width: 16,
     height: 16,
     flex: '0 0 16px',
 
@@ -87,17 +98,13 @@ export const Checkbox = styled('input', {
     backgroundColor: '#fafafa',
     display: 'inline-block',
     position: 'relative',
+    zIndex: 3,
 
     '&:checked': {
-        backgroundColor: '#e9ecee',
-        border: '1px solid #adb8c0',
-        boxShadow:
-            '0 1px 2px rgba(0,0,0,0.05), inset 0px -15px 10px -12px rgba(0,0,0,0.05), inset 15px 10px -12px rgba(255,255,255,0.1)',
-        color: '#99a1a7',
-    },
-
-    [`&:checked + ${Checkmark}`]: {
+        backgroundColor: '$blue',
+        border: '1px solid $blue',
         zIndex: 1,
+        color: '#99a1a7',
     },
 });
 export const ActionContainer = styled('div', {
@@ -109,4 +116,9 @@ export const ActionContainer = styled('div', {
         justifyContent: 'space-between',
         flexDirection: 'row',
     },
+});
+
+export const Link = styled(NextLink, {
+    color: 'inherit',
+    textDecoration: 'underline',
 });

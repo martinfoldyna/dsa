@@ -4,12 +4,25 @@ export const Container = styled('div', {
     padding: '$mobileContentSidePadding',
     margin: '0 auto',
     textAlign: 'center',
+    position: 'relative',
+    overflow: 'hidden',
 
     '@md': {
         margin: 0,
-        padding: 0,
         textAlign: 'left',
         minHeight: 695,
+    },
+
+    '&:before': {
+        position: 'absolute',
+        content: '""',
+        left: 0,
+        right: 0,
+        top: -108,
+        zIndex: -1,
+        height: '100%',
+        transform: 'skewY(-0.172rad)',
+        background: 'linear-gradient(261.28deg, #FFFFFF 22.99%, #FBFDFF 56.07%, #EDF3FF 100%)',
     },
 });
 
@@ -22,12 +35,13 @@ export const ContentContainer = styled('div', {
 
 export const Title = styled('h1', {
     fontWeight: 400,
-    marginTop: '1.875rem',
+    paddingTop: '1.875rem',
     fontSize: '2rem',
     lineHeight: '2.625rem',
+    margin: 0,
 
     '@md': {
-        marginTop: 123,
+        paddingTop: 123,
         fontSize: '2.5rem',
         maxWidth: 524,
         width: '100%',

@@ -11,7 +11,7 @@ export const Container = styled('section', {
         justifyContent: 'space-between',
         flexDirection: 'row',
         margin: '13.5625rem auto 0',
-        maxWidth: 1050,
+        maxWidth: 1093,
     },
 });
 

@@ -4,6 +4,8 @@ import { Button, Calc, SectionTitleHighlighted } from 'modules/ui';
 
 import * as Styled from '../ServicesSection';
 import { Image } from 'modules/ui/components/Image';
+import { RealEstateCalcDialog } from './RealEstateCalcDialog';
+import { MortgageCalcDialog } from './MortgageCalcDialog';
 
 export const RealEstate = () => (
     <Styled.Container>
@@ -19,15 +21,11 @@ export const RealEstate = () => (
                 <Styled.ButtonsContainer>
                     <div>
                         <Styled.ButtonLabel>Kolik investovat/spořit?</Styled.ButtonLabel>
-                        <Button type="secondary" icon={<Calc />}>
-                            Realitní kalkulačka
-                        </Button>
+                        <RealEstateCalcDialog />
                     </div>
                     <div>
                         <Styled.ButtonLabel>Jak si vytvořit rentu?</Styled.ButtonLabel>
-                        <Button type="secondary" icon={<Calc />}>
-                            Hypoteční kalkulačka
-                        </Button>
+                        <MortgageCalcDialog />
                     </div>
                 </Styled.ButtonsContainer>
             </Styled.TextContent>

@@ -4,6 +4,7 @@ import { Typography } from 'modules/ui';
 import { FooterContact } from './FooterContact';
 import Image from 'next/image';
 import { FooterCopy } from './FooterCopy';
+import { Map } from './Map';
 
 export const Footer = () => {
     return (
@@ -15,22 +16,7 @@ export const Footer = () => {
                 <FooterContact />
                 <Styled.TilesContainer>
                     <Styled.MapContainer>
-                        <div className="mapouter">
-                            <div className="gmap_canvas">
-                                <iframe
-                                    width="100%"
-                                    height="271"
-                                    id="gmap_canvas"
-                                    src="https://maps.google.com/maps?q=Rumjancevova%20696/3,%2046001%20Liberec&t=&z=13&ie=UTF8&iwloc=&output=embed"
-                                    frameBorder="0"
-                                    scrolling="no"
-                                    marginHeight={0}
-                                    marginWidth={0}
-                                />
-                                {/*<style>.mapouter{position:relative;text-align:right;height:500px;width:600px;}</style>*/}
-                                {/*<style>.gmap_canvas {overflow:hidden;background:none!important;height:500px;width:600px;}</style>*/}
-                            </div>
-                        </div>
+                        <Map />
                     </Styled.MapContainer>
                     <Styled.ImageContainer>
                         <Image src="/building.png" alt="Rumjancevova 696/3, 46001 Liberec" fill />

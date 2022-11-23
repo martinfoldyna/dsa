@@ -5,10 +5,6 @@ export const Container = styled('div', {
     maxWidth: 1040,
     margin: '4.5rem auto 0',
 
-    '@media (max-width: 1320px)': {
-        overflow: 'hidden',
-    },
-
     '@md': {
         marginTop: '3.875rem',
     },
@@ -54,6 +50,13 @@ export const ImageContainer = styled('div', {
     position: 'relative',
     display: 'flex',
     alignItems: 'flex-start',
+    overflow: 'hidden',
+
+    marginRight: '-1.5rem',
+
+    '@md': {
+        marginRight: 0,
+    },
 });
 
 export const TextContent = styled('div', {

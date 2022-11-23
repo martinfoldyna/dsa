@@ -1,12 +1,13 @@
+import React from 'react';
+
 import { Carousel } from 'modules/ui';
-import * as Styled from './Partners.styles';
+import { config } from 'stitches.config';
 
 import sabServis from 'public/sabServis.png';
 import spolak from 'public/spolak.png';
+
+import * as Styled from './Partners.styles';
 import { PartnerCard } from './PartnerCard';
-import { config } from '../../../../stitches.config';
-import { advantageItems } from '../../constants';
-import React from 'react';
 import { useEmbla } from '../../../hooks';
 
 const items = [
@@ -41,7 +42,7 @@ export const Partners = () => {
                 </Carousel.SliderItemsContainer>
             </Carousel.Container>
             <Styled.DotsContainer>
-                <Carousel.Dots length={advantageItems.length} selectedIndex={selectedIndex} onClick={scrollTo} />
+                <Carousel.Dots length={items.length} selectedIndex={selectedIndex} onClick={scrollTo} />
             </Styled.DotsContainer>
         </Styled.Container>
     );

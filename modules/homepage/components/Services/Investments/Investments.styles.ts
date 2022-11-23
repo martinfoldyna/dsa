@@ -4,12 +4,15 @@ import * as ServicesSection from '../ServicesSection';
 
 export * from '../ServicesSection';
 
+export const Container = styled(ServicesSection.Container, {});
+
 export const Description = styled(ServicesSection.Description, {
     maxWidth: 375,
 });
 
 export const StripesPattern = styled(ServicesSection.StripesPattern, {
     transform: 'scale(-1, 1)',
+    left: -100,
 });
 
 export const ImageContainer = styled(ServicesSection.ImageContainer, {

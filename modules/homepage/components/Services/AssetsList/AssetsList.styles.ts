@@ -2,13 +2,9 @@ import { styled } from 'stitches.config';
 import { Typography, OrderedList } from 'modules/ui';
 
 export const Container = styled('div', {
-    maxWidth: 1040,
+    maxWidth: 1088,
     margin: '5.625rem auto 0',
     padding: '$mobileContentSidePadding',
-
-    '@md': {
-        padding: 0,
-    },
 });
 
 export const SectionTitle = styled(Typography, {

@@ -5,4 +5,7 @@ export default {
         aboutUs: 'kdo-jsme',
         contact: 'contact',
     },
+    routes: {
+        termsAndConditions: '#',
+    },
 };

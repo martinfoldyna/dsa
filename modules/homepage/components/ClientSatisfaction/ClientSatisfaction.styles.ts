@@ -5,7 +5,7 @@ export const Section = styled('section', {
     padding: '$mobileContentSidePadding',
 
     '@md': {
-        maxWidth: 1256,
+        maxWidth: 1304,
         margin: '14.75rem auto 0',
         position: 'relative',
     },

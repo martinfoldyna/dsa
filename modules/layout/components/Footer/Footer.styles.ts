@@ -10,7 +10,6 @@ export const Header = styled('header', {
     padding: '$mobileContentSidePadding',
 
     '@sm': {
-        padding: 0,
         marginBottom: '4rem',
     },
 });
@@ -25,10 +24,12 @@ export const Title = styled('h2', {
 export const Content = styled('div', {
     maxWidth: '$maxContentWidth',
     margin: '0 auto',
-    padding: '4rem 0 0',
+    paddingTop: '4rem',
 
     '@sm': {
-        padding: '6.5625rem 0 5.0625rem',
+        padding: '$mobileContentSidePadding',
+        paddingTop: '6.5625rem',
+        paddingBottom: '5.0625rem',
     },
 });
 
@@ -50,6 +51,4 @@ export const ImageContainer = styled('div', {
     position: 'relative',
 });
 
-export const MapContainer = styled('div', {
-    backgroundColor: 'red',
-});
+export const MapContainer = styled('div', {});

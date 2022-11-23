@@ -11,13 +11,14 @@ export const Container = styled('div', {
 });
 
 export const Content = styled('div', {
-    maxWidth: 1256,
+    maxWidth: 1304,
     margin: '0 auto',
     color: '$tertiary',
     padding: '$mobileContentSidePadding',
 
     '@md': {
-        padding: '3.6875rem 0 1.75rem',
+        paddingTop: '3.6875rem',
+        paddingBottom: '1.75rem',
     },
 });
 

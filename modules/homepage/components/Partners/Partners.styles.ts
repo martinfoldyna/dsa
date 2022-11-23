@@ -2,13 +2,12 @@ import { styled } from 'stitches.config';
 import NextImage from 'next/image';
 
 export const Container = styled('section', {
-    maxWidth: 1035,
+    maxWidth: 1083,
     margin: '3.375rem 0 0',
     padding: '$mobileContentSidePadding',
 
     '@md': {
         margin: '5.6875rem auto 0',
-        padding: 0,
     },
 });
 export const Title = styled('p', {
@@ -51,6 +50,8 @@ export const Image = styled(NextImage, {
     },
 });
 export const DotsContainer = styled('div', {
+    marginTop: '1.875rem',
+
     '@md': {
         display: 'none',
     },

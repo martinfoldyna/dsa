@@ -5,6 +5,7 @@ export const { styled, css, globalCss, keyframes, getCssText, theme, createTheme
         colors: {
             text: '#111111',
             secondaryText: '#4A4A4A',
+            dialogBackdrop: '#000000CC',
             blueDarken: '#002365',
             blue: '#012B7B',
             blueSecondary: '#3E6ABD',
@@ -19,6 +20,7 @@ export const { styled, css, globalCss, keyframes, getCssText, theme, createTheme
             tertiary: '#F8F8F899',
             formPlaceholderText: '#A4A4A4',
             checkboxBorder: '#E0E0E0',
+            dialogBorder: '#EEEEEE',
             lightBlueGradient: 'linear-gradient(261.28deg, #FFFFFF -12.42%, #FBFDFF 11.35%, #EDF3FF 70.49%)',
             lightTealGradient: 'linear-gradient(261.94deg, #FFFFFF -93.75%, #EDF3FF 49.14%)',
         },

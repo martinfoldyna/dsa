@@ -3,7 +3,7 @@ export * from './AllOut';
 export * from './At';
 export * from './Calc';
 export * from './Clock';
-export * from './Close';
+export * from './CloseIcon';
 export * from './Hamburger';
 export * from './Logo';
 export * from './Marker';

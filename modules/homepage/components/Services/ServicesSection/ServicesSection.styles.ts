@@ -50,12 +50,13 @@ export const ImageContainer = styled('div', {
     position: 'relative',
     display: 'flex',
     alignItems: 'flex-start',
-    overflow: 'hidden',
+    marginTop: '1.25rem',
 
     marginRight: '-1.5rem',
 
     '@md': {
         marginRight: 0,
+        marginTop: 0,
     },
 });
 
@@ -69,6 +70,8 @@ export const StripesPattern = styled(StripesPatternSVG, {
     position: 'absolute',
     left: '-80px',
     bottom: 0,
+    overflow: 'hidden',
+    maxWidth: '100vw',
     transform: 'rotate(-9.15deg)',
 });
 

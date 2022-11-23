@@ -21,6 +21,7 @@ export const { styled, css, globalCss, keyframes, getCssText, theme, createTheme
             formPlaceholderText: '#A4A4A4',
             checkboxBorder: '#E0E0E0',
             dialogBorder: '#EEEEEE',
+            heroSubTitleText: '#5A5A5A',
             lightBlueGradient: 'linear-gradient(261.28deg, #FFFFFF -12.42%, #FBFDFF 11.35%, #EDF3FF 70.49%)',
             lightTealGradient: 'linear-gradient(261.94deg, #FFFFFF -93.75%, #EDF3FF 49.14%)',
         },

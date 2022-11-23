@@ -8,9 +8,11 @@ interface ImageProps extends NextImageProps {
 
 export const Image = ({ backdropPosition, ...rest }: ImageProps) => {
     return (
-        <Styled.Container>
-            <NextImage fill {...rest} />
-            <Styled.Backdrop position={backdropPosition} />
-        </Styled.Container>
+        <Styled.ImageContainer>
+            <Styled.Container>
+                <Styled.Image fill {...rest} />
+                <Styled.Backdrop position={backdropPosition} />
+            </Styled.Container>
+        </Styled.ImageContainer>
     );
 };

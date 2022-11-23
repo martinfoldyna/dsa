@@ -1,4 +1,3 @@
-import { Button } from 'modules/ui';
 import * as Styled from './HeroSection.styles';
 
 export const HeroSection = () => (
@@ -8,7 +7,8 @@ export const HeroSection = () => (
                 Propojujeme služby ze <Styled.AccentTitle>všech finančních oblastí</Styled.AccentTitle> tak, aby
                 přinášely maximální užitek.
             </Styled.Title>
-            <Button>Kontaktujte nás</Button>
+            <Styled.Text>Dojednejte si první nezávaznou konzultaci zdarma.</Styled.Text>
+            <Styled.Button>Kontaktujte nás</Styled.Button>
         </Styled.ContentContainer>
     </Styled.Container>
 );

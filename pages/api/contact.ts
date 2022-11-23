@@ -29,8 +29,9 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse<
         });
 
         const mailData: Options = {
-            from: { name: 'DSA Mailer', address: 'mailer@dsa.cz' as string },
-            to: data.email,
+            from: { name: process.env.NODE_FROM_NAME as string, address: process.env.NODE_FROM_ADDRESS as string },
+            to: process.env.NODE_RECIPIENT_EMAIL,
+            replyTo: data.email,
             subject: `Nová zpráva od ${data.email}`,
             text: data.message,
         };

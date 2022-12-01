@@ -7,7 +7,6 @@ export const Footer = styled('footer', {
 export const Header = styled('header', {
     color: '$white',
     marginBottom: '2rem',
-    padding: '$mobileContentSidePadding',
 
     '@sm': {
         marginBottom: '4rem',

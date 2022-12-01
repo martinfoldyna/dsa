@@ -12,16 +12,14 @@ import { ClientSatisfaction } from '../ClientSatisfaction';
 export const Homepage = () => (
     <>
         <Header />
-        <main>
-            <HeroSection />
-            <WhyUs />
-            <Services />
-            <OnlineFile />
-            <AboutUs />
-            <Partners />
-            <ClientSatisfaction />
-            <ContactUs />
-        </main>
+        <HeroSection />
+        <WhyUs />
+        <Services />
+        <OnlineFile />
+        <AboutUs />
+        <Partners />
+        <ClientSatisfaction />
+        <ContactUs />
         <Footer />
     </>
 );

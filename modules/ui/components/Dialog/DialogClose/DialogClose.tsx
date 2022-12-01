@@ -23,7 +23,7 @@ export const DialogClose = ({ withConfirm }: DialogCloseProps) => {
 
     return (
         <AlertDialog.Root>
-            <AlertDialog.Trigger>
+            <AlertDialog.Trigger asChild>
                 {!initiateClose && (
                     <Styled.Close onClick={() => setInitiateClose(true)}>
                         <CloseIcon />

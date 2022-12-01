@@ -8,15 +8,6 @@ export const Card = styled('div', {
     maxWidth: 1256,
     margin: '5rem auto 0',
     background: 'linear-gradient(261.46deg, #FFFFFF 0%, #FBFDFF 13.03%, #F0F5FF 100%)',
-    display: 'flex',
-    flexDirection: 'column',
-    padding: '4rem 0 0',
-
-    '@md': {
-        flexDirection: 'row',
-        padding: '6.6875rem 0 5.75rem 0',
-        margin: '14.4375rem auto 0',
-    },
 });
 
 export const SectionTitle = styled(DefaultSectionTitle, {
@@ -31,10 +22,9 @@ export const SectionTitle = styled(DefaultSectionTitle, {
 });
 
 export const ContentContainer = styled('div', {
-    padding: '$mobileContentSidePadding',
+    // padding: '$mobileContentSidePadding',
 
     '@lg': {
-        paddingLeft: '6.6875rem',
         maxWidth: 530,
         width: '100%',
     },
@@ -46,6 +36,24 @@ export const Description = styled(Typography, {
 
 export const ImageContainer = styled('div', {
     position: 'relative',
+    backgroundColor: '$white',
+
+    '&:before': {
+        position: 'absolute',
+        left: 0,
+        right: 0,
+        top: 0,
+        height: '50%',
+        background: 'linear-gradient(261.46deg, #FFFFFF 0%, #FBFDFF 13.03%, #F0F5FF 100%)',
+        content: '""',
+        zIndex: 1,
+    },
+
+    '@md': {
+        backgroundColor: 'transparent',
+
+        '&::before': { display: 'none' },
+    },
 });
 
 export const DesktopImage = styled(NextImage, {
@@ -62,8 +70,27 @@ export const DesktopImage = styled(NextImage, {
 export const MobileImage = styled(NextImage, {
     display: 'block',
     objectFit: 'cover',
+    width: '100vw',
+    position: 'relative',
+    zIndex: 2,
 
     '@md': {
         display: 'none',
+    },
+});
+
+export const Container = styled('div', {
+    maxWidth: 1088,
+    display: 'flex',
+    flexDirection: 'column',
+    padding: '$mobileContentSidePadding',
+    paddingTop: '4rem',
+
+    '@md': {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        paddingTop: '6.6875rem',
+        paddingBottom: '5.75rem',
+        margin: '14.4375rem auto 0',
     },
 });

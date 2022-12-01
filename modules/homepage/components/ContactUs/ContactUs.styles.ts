@@ -10,12 +10,16 @@ export const Container = styled('section', {
     flexDirection: 'column-reverse',
 
     '@md': {
-        margin: '10.75rem auto 9.5rem',
-        maxWidth: 1256,
-        padding: '3.75rem 6.75rem 4.5rem',
         display: 'grid',
         gridTemplateColumns: '6fr 4fr',
+        gap: '2rem',
+    },
+
+    '@media (min-width: 1256px)': {
+        margin: '10.75rem auto 9.5rem',
+        maxWidth: 1256,
         gap: '6.75rem',
+        padding: '3.75rem 6.75rem 4.5rem',
     },
 });
 

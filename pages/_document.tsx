@@ -8,6 +8,7 @@ export default class Document extends NextDocument {
             <Html lang="en">
                 <Head>
                     <style id="stitches" dangerouslySetInnerHTML={{ __html: getCssText() }} />
+                    <title>Digitální správa aktiv</title>
                 </Head>
                 <body>
                     <Main />

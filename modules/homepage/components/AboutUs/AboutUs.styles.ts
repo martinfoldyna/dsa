@@ -15,12 +15,6 @@ export const Container = styled('section', {
     },
 });
 
-export const Content = styled('div', {
-    '@md': {
-        paddingLeft: 5,
-    },
-});
-
 export const Title = styled(SectionTitle, {
     margin: 0,
 

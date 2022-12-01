@@ -48,11 +48,11 @@ export const RealEstateLists = () => (
                             {item.title}
                             {item.buttonHref && (
                                 <Styled.LinkContainer>
-                                    <Link href={item.buttonHref} passHref>
+                                    <a href={item.buttonHref} target="_blank" rel="noreferrer">
                                         <Button type="outline" icon={<ThreeDimension />}>
                                             Zobrazit 3D prohlídku
                                         </Button>
-                                    </Link>
+                                    </a>
                                 </Styled.LinkContainer>
                             )}
                         </OrderedList.ListItem>

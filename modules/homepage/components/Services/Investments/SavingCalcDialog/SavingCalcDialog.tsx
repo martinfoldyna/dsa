@@ -1,9 +1,9 @@
-import { Button, Calc, Dialog, Iframe } from 'modules/ui';
+import { BarChart, Button, Dialog, Iframe } from 'modules/ui';
 
 export const SavingCalcDialog = () => (
     <Dialog.Root>
         <Dialog.Trigger asChild>
-            <Button type="secondary" icon={<Calc />}>
+            <Button type="secondary" icon={<BarChart />}>
                 Spořící kalkulačka
             </Button>
         </Dialog.Trigger>

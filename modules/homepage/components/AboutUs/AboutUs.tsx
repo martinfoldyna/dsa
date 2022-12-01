@@ -8,7 +8,7 @@ import jakubImage from 'public/jakub.png';
 
 export const AboutUs = () => (
     <Styled.Container>
-        <Styled.Content>
+        <div>
             <Styled.Title>
                 Kdo <SectionTitleHighlighted>jsme?</SectionTitleHighlighted>
             </Styled.Title>
@@ -17,7 +17,7 @@ export const AboutUs = () => (
                 a Martina Chalupy. Již od svého počátku se zaměřuje na finanční oblast jako celek. Nenabízí proto jen
                 produkty, ale řešení celkové finanční situace klienta.
             </Styled.Description>
-        </Styled.Content>
+        </div>
         <Styled.CardsContainer>
             <PersonCard imageSrc={jakubImage} name="Jakub Vencovský" role="Jednatel" linkedInHref="#" />
             <PersonCard imageSrc={martinImage} name="Martin Chalupa" role="Jednatel" linkedInHref="#" />

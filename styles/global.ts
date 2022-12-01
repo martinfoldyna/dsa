@@ -8,4 +8,7 @@ export const globalStyles = globalCss({
     a: {
         textDecoration: 'none',
     },
+    main: {
+        overflowX: 'hidden',
+    },
 });

@@ -14,6 +14,8 @@ export const SectionTitle = styled(DefaultSectionTitle, {
 export const Section = styled('section', {
     maxWidth: 1075,
     width: '100%',
+    padding: '$mobileContentSidePadding',
+    boxSizing: 'border-box',
     margin: '1.25rem auto 4.625rem',
 
     '@md': {

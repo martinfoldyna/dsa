@@ -2,7 +2,8 @@ import { styled } from 'stitches.config';
 import { Typography, SectionTitle as DefaultSectionTitle, StripesPattern as StripesPatternSVG } from 'modules/ui';
 
 export const Container = styled('div', {
-    maxWidth: 1040,
+    maxWidth: 1088,
+    padding: '$mobileContentSidePadding',
     margin: '4.5rem auto 0',
 
     '@md': {
@@ -14,12 +15,9 @@ export const ContentTemplate = styled('div', {
     display: 'flex',
     flexDirection: 'column',
 
-    padding: '$mobileContentSidePadding',
-
     '@md': {
         flexDirection: 'row',
         justifyContent: 'space-between',
-        padding: 0,
     },
 });
 

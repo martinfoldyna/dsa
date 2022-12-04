@@ -1,6 +1,6 @@
 import realEstateImage from 'public/realestate.png';
 
-import { Button, Calc, SectionTitleHighlighted } from 'modules/ui';
+import { SectionTitleHighlighted } from 'modules/ui';
 
 import * as Styled from '../ServicesSection';
 import { Image } from 'modules/ui/components/Image';

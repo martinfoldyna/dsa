@@ -23,10 +23,10 @@ export const Title = styled('h2', {
 export const Content = styled('div', {
     maxWidth: '$maxContentWidth',
     margin: '0 auto',
+    padding: '$mobileContentSidePadding',
     paddingTop: '4rem',
 
     '@sm': {
-        padding: '$mobileContentSidePadding',
         paddingTop: '6.5625rem',
         paddingBottom: '5.0625rem',
     },

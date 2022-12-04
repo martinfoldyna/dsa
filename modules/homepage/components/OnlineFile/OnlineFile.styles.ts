@@ -73,6 +73,8 @@ export const MobileImage = styled(NextImage, {
     width: '100vw',
     position: 'relative',
     zIndex: 2,
+    left: '50%',
+    transform: 'translateX(-50%)',
 
     '@md': {
         display: 'none',

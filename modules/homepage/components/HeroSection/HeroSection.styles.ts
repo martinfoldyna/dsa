@@ -86,13 +86,12 @@ export const Button = styled(UIButton, {
 
 export const Image = styled(NextImage, {
     position: 'relative',
-    // width: '123%',
-    // objectFit: 'contain',
     left: '50%',
     transform: 'translateX(-50%)',
     height: '100%',
-    maxWidth: 460,
-    maxHeight: 400,
+
+    width: '100vw',
+
     objectFit: 'cover',
     objectPosition: 'center',
 
@@ -108,9 +107,12 @@ export const Image = styled(NextImage, {
 
 export const Stripes = styled(StripesPattern, {
     position: 'absolute',
-    width: '100%',
+    top: 0,
+    right: '-1.5rem',
+    left: 10,
     transform: 'rotate(-9.28deg)',
     transformOrigin: '0% 100%',
+    width: '100vw',
 
     '@md': {
         maxWidth: 608,

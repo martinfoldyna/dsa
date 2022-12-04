@@ -2,15 +2,28 @@ import { styled } from 'stitches.config';
 import NextImage from 'next/image';
 
 export const ImageContainer = styled('div', {
-    height: 364,
-    width: '100%',
-    paddingBottom: 16,
-    overflow: 'hidden',
-
-    '@md': {
+    '@lg': {
         height: 484,
         width: 540,
-        overflow: 'visible',
+    },
+});
+
+export const MobileImage = styled(NextImage, {
+    height: 377,
+    width: '100%',
+    overflow: 'hidden',
+    objectFit: 'contain',
+
+    '@lg': {
+        display: 'none',
+    },
+});
+
+export const DesktopImage = styled(NextImage, {
+    display: 'none',
+
+    '@lg': {
+        display: 'block',
     },
 });
 
@@ -34,7 +47,7 @@ export const Backdrop = styled('div', {
     zIndex: -1,
     transform: 'skewY(-0.169439rad)',
 
-    '@md': {
+    '@lg': {
         height: 392,
         width: 540,
     },

@@ -1,8 +1,6 @@
 import { styled } from 'stitches.config';
 
 export const Container = styled('section', {
-    padding: '$mobileContentSidePadding',
-
     '@md': {
         padding: 0,
         display: 'flex',

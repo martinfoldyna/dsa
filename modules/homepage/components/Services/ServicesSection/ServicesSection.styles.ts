@@ -69,8 +69,12 @@ export const StripesPattern = styled(StripesPatternSVG, {
     left: '-80px',
     bottom: 0,
     overflow: 'hidden',
-    maxWidth: '100vw',
+    maxWidth: '120%',
     transform: 'rotate(-9.15deg)',
+
+    '@md': {
+        maxWidth: '100vw',
+    },
 });
 
 export const ButtonLabel = styled('span', {

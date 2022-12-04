@@ -1,6 +1,9 @@
+import { AnimationOnScroll } from 'react-animation-on-scroll';
+
 import * as Styled from './Assets.styles';
-import { Button, Calc, SectionTitleHighlighted, Image, BarChart } from 'modules/ui';
+import { SectionTitleHighlighted, Image } from 'modules/ui';
 import assetsImage from 'public/assets.png';
+import config from 'config';
 
 export const Assets = () => (
     <Styled.Container>
@@ -18,8 +21,10 @@ export const Assets = () => (
                 </Styled.Description>
             </Styled.TextContent>
             <Styled.ImageContainer>
-                <Image backdropPosition="br" src={assetsImage} alt="Zabezpečení majetku a příjmu" />
-                <Styled.StripesPattern />
+                <AnimationOnScroll animateIn={config.animations.fadeIn}>
+                    <Image backdropPosition="br" src={assetsImage} alt="Zabezpečení majetku a příjmu" />
+                    <Styled.StripesPattern />
+                </AnimationOnScroll>
             </Styled.ImageContainer>
         </Styled.ContentTemplate>
     </Styled.Container>

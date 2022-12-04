@@ -8,4 +8,8 @@ export default {
     routes: {
         termsAndConditions: '#',
     },
+    animations: {
+        fadeIn: 'animate__fadeIn',
+        fadeInRight: 'animate__slideInRight',
+    },
 };

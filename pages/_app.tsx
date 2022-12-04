@@ -3,6 +3,7 @@ import { Poppins } from '@next/font/google';
 
 import 'normalize.css/normalize.css';
 import 'mapbox-gl/dist/mapbox-gl.css';
+import 'animate.css/animate.min.css';
 
 import { globalStyles } from 'styles/global';
 

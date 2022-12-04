@@ -1,4 +1,5 @@
 import { SectionTitleHighlighted } from 'modules/ui';
+import config from 'config';
 
 import * as Styled from './AboutUs.styles';
 import { PersonCard } from './PersonCard';
@@ -7,7 +8,7 @@ import martinImage from 'public/martin.png';
 import jakubImage from 'public/jakub.png';
 
 export const AboutUs = () => (
-    <Styled.Container>
+    <Styled.Container id={config.sections.aboutUs}>
         <div>
             <Styled.Title>
                 Kdo <SectionTitleHighlighted>jsme?</SectionTitleHighlighted>

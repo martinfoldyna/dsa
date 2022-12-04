@@ -18,7 +18,7 @@ export const Header = ({}: HeaderProps) => {
             <Styled.ContentContainer>
                 <Styled.LinksContainer>
                     {navigationItems.map(link => (
-                        <Styled.Link href={link.href} key={link.href}>
+                        <Styled.Link href={link.href} key={link.href} scroll={false}>
                             {link.title}
                         </Styled.Link>
                     ))}

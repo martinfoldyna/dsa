@@ -2,9 +2,10 @@ import { SectionTitleHighlighted, Typography } from 'modules/ui';
 
 import * as Styled from './ContactUs.styles';
 import { ContactForm } from './ContactForm';
+import config from 'config';
 
 export const ContactUs = () => (
-    <Styled.Container>
+    <Styled.Container id={config.sections.contact}>
         <ContactForm />
         <Styled.ContentContainer>
             <Styled.SectionTitle align="left">

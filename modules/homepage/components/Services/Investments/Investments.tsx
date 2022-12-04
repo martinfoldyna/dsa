@@ -1,16 +1,23 @@
-import * as Styled from './Investments.styles';
+import { AnimationOnScroll } from 'react-animation-on-scroll';
+
 import { SectionTitleHighlighted, Image } from 'modules/ui';
+import config from 'config';
+
 import investmentsImage from 'public/investments.png';
+import * as Styled from './Investments.styles';
 import { SavingCalcDialog } from './SavingCalcDialog';
 import { RentCalcDialog } from './RentCalcDialog';
 
 export const Investments = () => (
     <Styled.Container>
         <Styled.ContentTemplate>
-            <Styled.ImageContainer>
-                <Image backdropPosition="bl" src={investmentsImage} alt="Nemovitosti" />
-                <Styled.StripesPattern />
-            </Styled.ImageContainer>
+            <AnimationOnScroll animateIn={config.animations.fadeIn}>
+                <Styled.ImageContainer>
+                    <Image backdropPosition="bl" src={investmentsImage} alt="Nemovitosti" />
+                    <Styled.StripesPattern />
+                </Styled.ImageContainer>
+            </AnimationOnScroll>
+
             <div>
                 <Styled.SectionTitle as="h3">
                     Služby v oblasti <br />

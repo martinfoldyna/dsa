@@ -1,11 +1,15 @@
-import realEstateImage from 'public/realestate.png';
+import { AnimationOnScroll } from 'react-animation-on-scroll';
 
 import { SectionTitleHighlighted } from 'modules/ui';
+import config from 'config';
 
 import * as Styled from '../ServicesSection';
+
 import { Image } from 'modules/ui/components/Image';
 import { RealEstateCalcDialog } from './RealEstateCalcDialog';
 import { MortgageCalcDialog } from './MortgageCalcDialog';
+
+import realEstateImage from 'public/realestate.png';
 
 export const RealEstate = () => (
     <Styled.Container>
@@ -29,10 +33,12 @@ export const RealEstate = () => (
                     </div>
                 </Styled.ButtonsContainer>
             </Styled.TextContent>
-            <Styled.ImageContainer>
-                <Image backdropPosition="br" src={realEstateImage} alt="Nemovitosti" />
-                <Styled.StripesPattern />
-            </Styled.ImageContainer>
+            <AnimationOnScroll animateIn={config.animations.fadeIn}>
+                <Styled.ImageContainer>
+                    <Image backdropPosition="br" src={realEstateImage} alt="Nemovitosti" />
+                    <Styled.StripesPattern />
+                </Styled.ImageContainer>
+            </AnimationOnScroll>
         </Styled.ContentTemplate>
     </Styled.Container>
 );

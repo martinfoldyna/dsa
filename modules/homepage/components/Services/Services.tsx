@@ -1,4 +1,8 @@
+import { AnimationOnScroll } from 'react-animation-on-scroll';
+
 import { SectionTitle, SectionTitleHighlighted } from 'modules/ui';
+import config from 'config';
+
 import * as Styled from './Services.styles';
 import { RealEstate } from './RealEstate';
 import { RealEstateLists } from './RealEstateLists';
@@ -8,7 +12,7 @@ import { Assets } from './Assets';
 import { AssetsList } from './AssetsList';
 
 export const Services = () => (
-    <Styled.Section>
+    <Styled.Section id={config.sections.services}>
         <SectionTitle>
             Naše <SectionTitleHighlighted>služby</SectionTitleHighlighted>
         </SectionTitle>

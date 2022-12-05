@@ -31,7 +31,10 @@ export const SectionTitle = styled(DefaultSectionTitle, {
 
 export const Description = styled(Typography, {
     marginBottom: '2rem',
-    maxWidth: 295,
+
+    '@md': {
+        maxWidth: 295,
+    },
 });
 
 export const ButtonsContainer = styled('div', {

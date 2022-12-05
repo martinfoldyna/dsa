@@ -19,6 +19,10 @@ export const ImageContainer = styled(ServicesSection.ImageContainer, {
     order: 1,
 
     '@md': {
+        marginRight: '1rem',
         order: 0,
+    },
+    '@lg': {
+        marginRight: 0,
     },
 });

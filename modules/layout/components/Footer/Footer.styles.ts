@@ -37,12 +37,16 @@ export const TilesContainer = styled('div', {
     gridTemplateColumns: '1fr',
     height: 484,
     marginTop: '3.5rem',
+    marginLeft: '-1.5rem',
+    marginRight: '-1.5rem',
 
     '@sm': {
         gridTemplateColumns: '1fr 1fr',
         gap: 9,
         marginTop: '4rem',
         height: 271,
+        marginLeft: 0,
+        marginRight: 0,
     },
 });
 

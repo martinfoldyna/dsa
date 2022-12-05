@@ -22,8 +22,6 @@ export const SectionTitle = styled(DefaultSectionTitle, {
 });
 
 export const ContentContainer = styled('div', {
-    // padding: '$mobileContentSidePadding',
-
     '@lg': {
         maxWidth: 530,
         width: '100%',
@@ -37,6 +35,8 @@ export const Description = styled(Typography, {
 export const ImageContainer = styled('div', {
     position: 'relative',
     backgroundColor: '$white',
+    marginRight: '-1.5rem',
+    marginLeft: '-1.5rem',
 
     '&:before': {
         position: 'absolute',
@@ -51,6 +51,8 @@ export const ImageContainer = styled('div', {
 
     '@md': {
         backgroundColor: 'transparent',
+        marginRight: 0,
+        marginLeft: 0,
 
         '&::before': { display: 'none' },
     },
@@ -70,7 +72,9 @@ export const DesktopImage = styled(NextImage, {
 export const MobileImage = styled(NextImage, {
     display: 'block',
     objectFit: 'cover',
+    objectPosition: 'center',
     width: '100vw',
+    height: 530,
     position: 'relative',
     zIndex: 2,
     left: '50%',

@@ -12,7 +12,7 @@ export const MobileImage = styled(NextImage, {
     height: 377,
     width: '100%',
     overflow: 'hidden',
-    objectFit: 'contain',
+    objectFit: 'cover',
 
     '@lg': {
         display: 'none',
@@ -39,17 +39,19 @@ export const Image = styled(NextImage, {
 
 export const Backdrop = styled('div', {
     position: 'absolute',
-    bottom: 14,
+    bottom: -16,
     height: 272,
     width: '100%',
     left: 14,
     background: '$lightBlueGradient',
     zIndex: -1,
     transform: 'skewY(-0.169439rad)',
+    transformOrigin: '0 100%',
 
     '@lg': {
         height: 392,
         width: 540,
+        bottom: -32,
     },
 
     variants: {

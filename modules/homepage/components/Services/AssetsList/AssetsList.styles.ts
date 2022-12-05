@@ -3,8 +3,12 @@ import { Typography, OrderedList } from 'modules/ui';
 
 export const Container = styled('div', {
     maxWidth: 1088,
-    margin: '5.625rem auto 0',
     padding: '$mobileContentSidePadding',
+    margin: '3.9375rem auto 0',
+
+    '@md': {
+        marginTop: '5.625rem',
+    },
 });
 
 export const SectionTitle = styled(Typography, {

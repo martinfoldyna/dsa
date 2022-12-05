@@ -11,12 +11,12 @@ import { RentCalcDialog } from './RentCalcDialog';
 export const Investments = () => (
     <Styled.Container>
         <Styled.ContentTemplate>
-            <AnimationOnScroll animateIn={config.animations.fadeIn}>
-                <Styled.ImageContainer>
+            <Styled.ImageContainer>
+                <AnimationOnScroll animateIn={config.animations.fadeIn}>
                     <Image backdropPosition="bl" src={investmentsImage} alt="Nemovitosti" />
                     <Styled.StripesPattern />
-                </Styled.ImageContainer>
-            </AnimationOnScroll>
+                </AnimationOnScroll>
+            </Styled.ImageContainer>
 
             <div>
                 <Styled.SectionTitle as="h3">

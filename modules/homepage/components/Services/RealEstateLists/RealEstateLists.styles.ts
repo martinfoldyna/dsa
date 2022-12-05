@@ -6,7 +6,7 @@ export const Container = styled('div', {
     maxWidth: 1088,
     padding: '$mobileContentSidePadding',
     gap: '2rem',
-    margin: '3rem 0 0',
+    margin: '4.0625rem 0 0',
 
     '@md': {
         gridTemplateColumns: '1fr 1fr',

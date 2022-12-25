@@ -4,7 +4,11 @@ import * as ServicesSection from '../ServicesSection';
 
 export * from '../ServicesSection';
 
-export const Container = styled(ServicesSection.Container, {});
+export const Container = styled(ServicesSection.Container, {
+    '@md': {
+        marginTop: '12.5625rem',
+    },
+});
 
 export const Description = styled(ServicesSection.Description, {
     maxWidth: 375,

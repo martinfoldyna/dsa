@@ -20,16 +20,12 @@ const sections = [
         items: [
             { title: 'Stanovení strategie a ceny' },
             {
-                title: (
-                    <span>
-                        Příprava prezentace nemovitosti <br /> (foto, 3D prohlídky, půdorysy)
-                    </span>
-                ),
+                title: 'Příprava prezentace nemovitosti',
                 buttonHref: 'https://my.matterport.com/show/?m=Uay42B9zUmA',
             },
             { title: 'Samotná prezentace a komunikace se zájemci' },
             { title: 'Smluvní dokumentace' },
-            { title: 'Administrativa ( Katastr, předávací protokol, daně)' },
+            { title: 'Vyřízení potřebné administrativy' },
         ],
     },
 ];
@@ -50,7 +46,7 @@ export const RealEstateLists = () => (
                                 <Styled.LinkContainer>
                                     <a href={item.buttonHref} target="_blank" rel="noreferrer">
                                         <Button type="outline" icon={<ThreeDimension />}>
-                                            Zobrazit 3D prohlídku
+                                            Vzorová 3D prohlídka
                                         </Button>
                                     </a>
                                 </Styled.LinkContainer>

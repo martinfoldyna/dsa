@@ -23,10 +23,9 @@ export const Header = ({}: HeaderProps) => {
                         </Styled.Link>
                     ))}
                 </Styled.LinksContainer>
-                {/* TODO: Fix me */}
-                <Link href="#">
+                <a href="https://dsa.myplann.cz/login" target="_blank" rel="noreferrer">
                     <Button type="secondary">Klientské centrum</Button>
-                </Link>
+                </a>
             </Styled.ContentContainer>
             <Styled.MobileContentContainer>
                 <Hamburger onClick={() => setOpenMenu(true)} />

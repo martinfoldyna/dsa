@@ -3,15 +3,18 @@ import { Button, SectionTitle as DefaultSectionTitle } from 'modules/ui';
 
 export const Section = styled('section', {
     padding: '$mobileContentSidePadding',
+    margin: '4.5rem auto 0',
 
     '@md': {
         maxWidth: 1304,
-        margin: '14.75rem auto 0',
+        marginTop: '14.75rem',
         position: 'relative',
     },
 });
 
-export const SectionTitle = styled(DefaultSectionTitle, {});
+export const SectionTitle = styled(DefaultSectionTitle, {
+    marginTop: 0,
+});
 
 export const ContentContainer = styled('div', {
     maxWidth: 1040,

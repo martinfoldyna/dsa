@@ -1,16 +1,16 @@
 import { styled } from 'stitches.config';
-import { Typography, Button as UIButton, StripesPattern } from 'modules/ui';
+import { Typography, Button as UIButton, StripesPattern, MobileStripes as MobileStripesIcon } from 'modules/ui';
 import NextImage from 'next/image';
 
 export const Container = styled('div', {
     padding: '$mobileContentSidePadding',
-    margin: '0 auto',
+    margin: '66px auto 0',
     textAlign: 'center',
     position: 'relative',
     overflow: 'hidden',
 
     '@md': {
-        margin: 0,
+        margin: '83px 0 0',
         textAlign: 'left',
         minHeight: 695,
 
@@ -105,18 +105,33 @@ export const Image = styled(NextImage, {
     },
 });
 
-export const Stripes = styled(StripesPattern, {
+const StripesBase = {
     position: 'absolute',
-    top: 0,
+    top: 96,
     right: '-1.5rem',
-    left: 10,
     transform: 'rotate(-9.28deg)',
-    transformOrigin: '0% 100%',
-    width: '100vw',
+    transformOrigin: '100% 100%',
+};
+
+export const Stripes = styled(StripesPattern, {
+    display: 'none',
 
     '@md': {
+        display: 'block',
+        ...StripesBase,
+
         maxWidth: 608,
         right: -58,
-        top: 156,
+        top: 60,
+    },
+});
+
+export const MobileStripes = styled(MobileStripesIcon, {
+    ...StripesBase,
+    height: 135,
+    top: 56,
+
+    '@md': {
+        display: 'none',
     },
 });

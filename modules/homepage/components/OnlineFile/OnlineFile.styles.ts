@@ -13,15 +13,19 @@ export const Card = styled('div', {
 export const SectionTitle = styled(DefaultSectionTitle, {
     textAlign: 'left',
     margin: 0,
-    fontSize: '2.5rem',
+    fontSize: '2rem',
     lineHeight: 1.125,
 
     '@md': {
+        fontSize: '2.5rem',
         lineHeight: 1.5,
     },
 });
 
 export const ContentContainer = styled('div', {
+    position: 'relative',
+    zIndex: 3,
+
     '@lg': {
         maxWidth: 530,
         width: '100%',
@@ -37,6 +41,7 @@ export const ImageContainer = styled('div', {
     backgroundColor: '$white',
     marginRight: '-1.5rem',
     marginLeft: '-1.5rem',
+    marginTop: '-2rem',
 
     '&:before': {
         position: 'absolute',
@@ -97,6 +102,14 @@ export const Container = styled('div', {
         justifyContent: 'space-between',
         paddingTop: '6.6875rem',
         paddingBottom: '5.75rem',
-        margin: '14.4375rem auto 0',
+        margin: '12.8125rem auto 0',
+    },
+});
+
+export const Link = styled('a', {
+    zIndex: 3,
+
+    '@md': {
+        zIndex: 0,
     },
 });

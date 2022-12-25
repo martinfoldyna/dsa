@@ -36,10 +36,6 @@ export const Title = styled('h3', {
     marginBottom: '0.5rem',
     fontWeight: 400,
     lineHeight: '1.875rem',
-
-    '@md': {
-        lineHeight: '2.5rem',
-    },
 });
 
 export const Description = styled('p', {

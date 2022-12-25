@@ -37,7 +37,7 @@ export const ContactForm = () => {
             <Styled.SmallText>* Povinné</Styled.SmallText>
             <Styled.Form onSubmit={handleSubmit}>
                 <Styled.FormContent>
-                    <Styled.Input type="email" name="email" placeholder="Email" />
+                    <Styled.Input type="email" name="email" placeholder="Email*" />
                     <Styled.Input type="tel" name="phone" autoComplete="tel" placeholder="Telefon" />
                     <Styled.Textarea name="message" autoComplete="off" placeholder="Vaše zpráva*" required />
                 </Styled.FormContent>

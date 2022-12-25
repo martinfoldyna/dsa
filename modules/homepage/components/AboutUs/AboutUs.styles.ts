@@ -2,10 +2,12 @@ import { styled } from 'stitches.config';
 import { SectionTitle, Typography } from 'modules/ui';
 
 export const Container = styled('section', {
+    position: 'relative',
     display: 'flex',
     flexDirection: 'column',
     padding: '$mobileContentSidePadding',
-    margin: '2.875rem 0 0',
+    margin: '-5.375rem 0 0',
+    zIndex: 3,
 
     '@lg': {
         justifyContent: 'space-between',

@@ -21,7 +21,7 @@ const items = [
 export const Partners = () => {
     const { emblaRef, scrollTo, selectedIndex } = useEmbla({
         slidesToScroll: 1,
-        align: 'center',
+        align: 'start',
         breakpoints: { [config.media.md]: { active: false } },
     });
 

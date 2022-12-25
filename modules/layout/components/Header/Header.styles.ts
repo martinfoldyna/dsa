@@ -4,9 +4,17 @@ import { styled } from 'stitches.config';
 import { Logo as LogoIcon } from 'modules/ui';
 
 export const Container = styled('header', {
+    position: 'fixed',
+    top: 0,
+    left: 0,
+    right: 0,
+    zIndex: 10,
+
     display: 'flex',
     justifyContent: 'space-between',
     alignItems: 'center',
+
+    backgroundColor: '$white',
     borderBottom: '1px solid $separator',
 
     padding: '0.75rem 1.5rem 1rem',

@@ -1,6 +1,10 @@
 import { styled } from 'stitches.config';
 import NextImage from 'next/image';
 
+import { Carousel } from 'modules/ui';
+
+const sliderPaddingLeft = '1.375rem';
+
 export const Container = styled('section', {
     maxWidth: 1083,
     margin: '3.375rem 0 0',
@@ -23,22 +27,15 @@ export const Title = styled('p', {
     },
 });
 export const SliderItem = styled('div', {
-    margin: '0 1.375rem',
-    flex: '0 0 100%',
+    flex: `0 0 calc(50% - ${sliderPaddingLeft})`,
     display: 'flex',
     flexDirection: 'column',
     alignItems: 'center',
+    margin: `0 calc(${sliderPaddingLeft} / 2)`,
 
     '@md': {
         flex: 'auto',
         display: 'block',
-    },
-
-    '&:first-of-type': {
-        marginLeft: 0,
-    },
-    '&:last-of-type': {
-        marginRight: 0,
     },
 });
 export const Image = styled(NextImage, {

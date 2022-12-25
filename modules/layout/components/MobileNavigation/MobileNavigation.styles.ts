@@ -1,9 +1,9 @@
 import NextLink from 'next/link';
 
 import { styled } from 'stitches.config';
-import { Logo as SVGLogo } from 'modules/ui';
+import { Logo as SVGLogo, Button as UIButton } from 'modules/ui';
 
-const sidePadding = '1.3125rem';
+const sidePadding = '1.5rem';
 
 export const Logo = styled(SVGLogo, {
     width: 106,
@@ -18,7 +18,12 @@ export const Container = styled('div', {
     bottom: 0,
     backgroundColor: '$blueGradient',
     color: '$white',
+    zIndex: 11,
     padding: `0.75rem ${sidePadding}`,
+
+    display: 'grid',
+    gridTemplateColumns: '1fr',
+    gridTemplateRows: '1 fr 1fr',
 });
 
 export const Header = styled('div', {
@@ -53,4 +58,18 @@ export const Link = styled(NextLink, {
     textDecoration: 'none',
     padding: '1.375rem 0 1.125rem',
     display: 'block',
+});
+
+export const ClientCenterLink = styled('a', {
+    width: '100%',
+});
+
+export const Button = styled(UIButton, {
+    width: '100%',
+});
+
+export const FooterContainer = styled('div', {
+    display: 'flex',
+    alignItems: 'flex-end',
+    marginBottom: '9.125rem',
 });

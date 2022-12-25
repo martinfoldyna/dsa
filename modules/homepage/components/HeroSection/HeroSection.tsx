@@ -15,6 +15,7 @@ export const HeroSection = () => (
             <Styled.ImageContainer>
                 <Styled.Image src={heroImage} alt="člověk s počítačem v ruce" />
                 <Styled.Stripes />
+                <Styled.MobileStripes />
             </Styled.ImageContainer>
         </Styled.ContentContainer>
     </Styled.Container>

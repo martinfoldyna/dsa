@@ -23,7 +23,9 @@ export const OnlineFile = () => (
                         investičního horizontu. <br /> <br /> Aplikace umožňuje i detailní náhled na celou klientovu
                         finanční situaci a na aktuální hodnotu jeho majetku a portfolia.
                     </Styled.Description>
-                    <Button>Přejít do klientského centra</Button>
+                    <Styled.Link href="https://dsa.myplann.cz/login" target="_blank" rel="noreferrer">
+                        <Button>Přejít do klientského centra</Button>
+                    </Styled.Link>
                 </Styled.ContentContainer>
                 <Styled.ImageContainer>
                     <Styled.DesktopImage src={fileDesktopImage} alt="Notebook a modré pozadí" />

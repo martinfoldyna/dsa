@@ -6,6 +6,7 @@ export const SectionTitle = styled('h2', {
     textAlign: 'center',
     fontWeight: 400,
     color: '$text',
+    marginBottom: '1rem',
 
     variants: {
         align: {

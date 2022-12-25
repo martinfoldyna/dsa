@@ -4,7 +4,7 @@ export const SavingCalcDialog = () => (
     <Dialog.Root>
         <Dialog.Trigger asChild>
             <Button type="secondary" icon={<BarChart />}>
-                Spořící kalkulačka
+                Kalkulačka zhodnocení
             </Button>
         </Dialog.Trigger>
         <Dialog.Portal>

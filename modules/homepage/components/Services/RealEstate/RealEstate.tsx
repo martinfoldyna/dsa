@@ -3,7 +3,7 @@ import { AnimationOnScroll } from 'react-animation-on-scroll';
 import { SectionTitleHighlighted } from 'modules/ui';
 import config from 'config';
 
-import * as Styled from '../ServicesSection';
+import * as Styled from './RealEstate.styles';
 
 import { Image } from 'modules/ui/components/Image';
 import { RealEstateCalcDialog } from './RealEstateCalcDialog';
@@ -24,11 +24,11 @@ export const RealEstate = () => (
                 </Styled.Description>
                 <Styled.ButtonsContainer>
                     <div>
-                        <Styled.ButtonLabel>Kolik investovat/spořit?</Styled.ButtonLabel>
+                        <Styled.ButtonLabel>Chci koupit nebo prodat nemovitost:</Styled.ButtonLabel>
                         <RealEstateCalcDialog />
                     </div>
                     <div>
-                        <Styled.ButtonLabel>Jak si vytvořit rentu?</Styled.ButtonLabel>
+                        <Styled.ButtonLabel>Spočítat splátku hypotéky:</Styled.ButtonLabel>
                         <MortgageCalcDialog />
                     </div>
                 </Styled.ButtonsContainer>

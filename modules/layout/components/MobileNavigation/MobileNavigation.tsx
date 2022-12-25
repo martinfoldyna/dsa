@@ -14,25 +14,28 @@ interface MobileNavigationProps {
 export const MobileNavigation = ({ close }: MobileNavigationProps) => (
     <Portal.Root>
         <Styled.Container>
-            <Styled.Header>
-                <Styled.Logo currentColor />
-                <CloseIcon onClick={close} />
-            </Styled.Header>
-            <Styled.Separator />
-            <Styled.LinksContainer>
-                {navigationItems.map(item => (
-                    <Fragment key={item.href}>
-                        <Styled.Link href={item.href} onClick={close}>
-                            {item.title}
-                        </Styled.Link>
-                        <Styled.Separator />
-                    </Fragment>
-                ))}
-            </Styled.LinksContainer>
-            {/* TODO: Fix me */}
-            <Link href="#">
-                <Button type="secondary">Klientské centrum</Button>
-            </Link>
+            <div>
+                <Styled.Header>
+                    <Styled.Logo currentColor />
+                    <CloseIcon onClick={close} />
+                </Styled.Header>
+                <Styled.Separator />
+                <Styled.LinksContainer>
+                    {navigationItems.map(item => (
+                        <Fragment key={item.href}>
+                            <Styled.Link href={item.href} onClick={close}>
+                                {item.title}
+                            </Styled.Link>
+                            <Styled.Separator />
+                        </Fragment>
+                    ))}
+                </Styled.LinksContainer>
+            </div>
+            <Styled.FooterContainer>
+                <Styled.ClientCenterLink href="https://dsa.myplann.cz/login" target="_blank" rel="noreferrer">
+                    <Styled.Button type="secondary">Klientské centrum</Styled.Button>
+                </Styled.ClientCenterLink>
+            </Styled.FooterContainer>
         </Styled.Container>
     </Portal.Root>
 );

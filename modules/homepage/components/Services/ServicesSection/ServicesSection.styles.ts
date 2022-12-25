@@ -7,7 +7,7 @@ export const Container = styled('div', {
     margin: '4.5rem auto 0',
 
     '@md': {
-        marginTop: '3.875rem',
+        marginTop: '11.25rem',
     },
 });
 
@@ -26,7 +26,7 @@ export const SectionTitle = styled(DefaultSectionTitle, {
     fontSize: '2rem',
     lineHeight: '2.625rem',
     marginTop: 0,
-    marginBottom: '1.5rem',
+    marginBottom: '1rem',
 });
 
 export const Description = styled(Typography, {

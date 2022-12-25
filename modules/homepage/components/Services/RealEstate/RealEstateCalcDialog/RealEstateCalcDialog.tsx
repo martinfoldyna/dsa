@@ -1,10 +1,10 @@
-import { Button, Iframe, BarChart, Dialog } from 'modules/ui';
+import { Button, Iframe, Dialog, House } from 'modules/ui';
 
 export const RealEstateCalcDialog = () => (
     <Dialog.Root>
         <Dialog.Trigger asChild>
-            <Button type="secondary" icon={<BarChart />}>
-                Realitní kalkulačka
+            <Button type="secondary" icon={<House />}>
+                Zadat nabídku / poptávku
             </Button>
         </Dialog.Trigger>
         <Dialog.Portal>

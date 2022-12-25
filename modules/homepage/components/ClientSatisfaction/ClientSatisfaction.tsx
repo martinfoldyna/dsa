@@ -33,7 +33,7 @@ const clients = [
 
 export const ClientSatisfaction = () => {
     const { emblaRef, scrollTo, selectedIndex } = useEmbla({
-        slidesToScroll: 1,
+        slidesToScroll: 2,
         loop: false,
         align: 'start',
         breakpoints: { [config.media.md]: { loop: true } },

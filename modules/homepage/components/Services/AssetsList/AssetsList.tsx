@@ -1,5 +1,9 @@
-import * as Styled from './AssetsList.styles';
+import { AnimationOnScroll } from 'react-animation-on-scroll';
+
 import { OrderedList } from 'modules/ui';
+import config from 'config';
+
+import * as Styled from './AssetsList.styles';
 
 const listItems = [
     'Pojištěním osob',
@@ -11,12 +15,14 @@ const listItems = [
 ];
 
 export const AssetsList = () => (
-    <Styled.Container>
-        <Styled.SectionTitle>Zabýváme se</Styled.SectionTitle>
-        <Styled.List>
-            {listItems.map(item => (
-                <OrderedList.ListItem key={item}>{item}</OrderedList.ListItem>
-            ))}
-        </Styled.List>
-    </Styled.Container>
+    <AnimationOnScroll animateIn={config.animations.fadeIn}>
+        <Styled.Container>
+            <Styled.SectionTitle>Zabýváme se</Styled.SectionTitle>
+            <Styled.List>
+                {listItems.map(item => (
+                    <OrderedList.ListItem key={item}>{item}</OrderedList.ListItem>
+                ))}
+            </Styled.List>
+        </Styled.Container>
+    </AnimationOnScroll>
 );

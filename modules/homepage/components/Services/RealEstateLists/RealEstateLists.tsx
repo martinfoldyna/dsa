@@ -1,6 +1,7 @@
-import Link from 'next/link';
+import { AnimationOnScroll } from 'react-animation-on-scroll';
 
 import { Button, OrderedList, ThreeDimension } from 'modules/ui';
+import config from 'config';
 
 import * as Styled from './RealEstateLists.styles';
 
@@ -31,30 +32,32 @@ const sections = [
 ];
 
 export const RealEstateLists = () => (
-    <Styled.Container>
-        {sections.map(section => (
-            <div key={section.title}>
-                <Styled.TitleContainer>
-                    <Styled.SectionTitle>S čím pomáháme</Styled.SectionTitle>
-                    <Styled.TitlePill>{section.title}</Styled.TitlePill>
-                </Styled.TitleContainer>
-                <OrderedList.List>
-                    {section.items.map((item, index) => (
-                        <OrderedList.ListItem key={`${section.title}_${index}`}>
-                            {item.title}
-                            {item.buttonHref && (
-                                <Styled.LinkContainer>
-                                    <a href={item.buttonHref} target="_blank" rel="noreferrer">
-                                        <Button type="outline" icon={<ThreeDimension />}>
-                                            Vzorová 3D prohlídka
-                                        </Button>
-                                    </a>
-                                </Styled.LinkContainer>
-                            )}
-                        </OrderedList.ListItem>
-                    ))}
-                </OrderedList.List>
-            </div>
-        ))}
-    </Styled.Container>
+    <AnimationOnScroll animateIn={config.animations.fadeIn}>
+        <Styled.Container>
+            {sections.map(section => (
+                <div key={section.title}>
+                    <Styled.TitleContainer>
+                        <Styled.SectionTitle>S čím pomáháme</Styled.SectionTitle>
+                        <Styled.TitlePill>{section.title}</Styled.TitlePill>
+                    </Styled.TitleContainer>
+                    <OrderedList.List>
+                        {section.items.map((item, index) => (
+                            <OrderedList.ListItem key={`${section.title}_${index}`}>
+                                {item.title}
+                                {item.buttonHref && (
+                                    <Styled.LinkContainer>
+                                        <a href={item.buttonHref} target="_blank" rel="noreferrer">
+                                            <Button type="outline" icon={<ThreeDimension />}>
+                                                Vzorová 3D prohlídka
+                                            </Button>
+                                        </a>
+                                    </Styled.LinkContainer>
+                                )}
+                            </OrderedList.ListItem>
+                        ))}
+                    </OrderedList.List>
+                </div>
+            ))}
+        </Styled.Container>
+    </AnimationOnScroll>
 );

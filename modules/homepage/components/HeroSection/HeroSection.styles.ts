@@ -1,5 +1,11 @@
 import { styled } from 'stitches.config';
-import { Typography, Button as UIButton, StripesPattern, MobileStripes as MobileStripesIcon } from 'modules/ui';
+import {
+    Typography,
+    Button as UIButton,
+    StripesPattern,
+    MobileStripes as MobileStripesIcon,
+    MobileBackdrop as MobileBackdropSVG,
+} from 'modules/ui';
 import NextImage from 'next/image';
 
 export const Container = styled('div', {
@@ -25,6 +31,20 @@ export const Container = styled('div', {
             transformOrigin: '0% 100%',
             background: 'linear-gradient(261.28deg, #FFFFFF 22.99%, #FBFDFF 56.07%, #EDF3FF 100%)',
         },
+    },
+});
+
+export const MobileBackdrop = styled('div', {
+    position: 'absolute',
+    top: -256,
+    background: 'linear-gradient(339.46deg, #FFFFFF 7.67%, #FBFDFF 39%, #EDF3FF 81.11%)',
+    zIndex: -1,
+    height: 982,
+    left: 0,
+    right: 0,
+
+    '@md': {
+        display: 'none',
     },
 });
 

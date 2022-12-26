@@ -3,6 +3,7 @@ import heroImage from 'public/heroImage.png';
 
 export const HeroSection = () => (
     <Styled.Container>
+        <Styled.MobileBackdrop />
         <Styled.ContentContainer>
             <Styled.TextContainer>
                 <Styled.Title>

@@ -5,6 +5,7 @@ import { SectionTitle as DefaultSectionTitle } from 'modules/ui';
 export const SectionTitle = styled(DefaultSectionTitle, {
     marginTop: 0,
     marginBottom: '1rem',
+    padding: '$mobileContentSidePadding',
 
     '@md': {
         marginBottom: '2.6875rem',
@@ -14,7 +15,6 @@ export const SectionTitle = styled(DefaultSectionTitle, {
 export const Section = styled('section', {
     maxWidth: 1075,
     width: '100%',
-    padding: '$mobileContentSidePadding',
     boxSizing: 'border-box',
     margin: '1.25rem auto 4.625rem',
 

@@ -13,6 +13,7 @@ export * from './RecordVoice';
 export * from './Star';
 export * from './StripesPattern';
 export * from './MobileStripes';
+export * from './MobileBackdrop';
 export * from './BarChart';
 export * from './3D';
 export * from './Checkmark';

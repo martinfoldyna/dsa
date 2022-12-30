@@ -35,6 +35,9 @@ export const { styled, css, globalCss, keyframes, getCssText, theme, createTheme
         space: {
             mobileContentSidePadding: '0 1.5rem',
         },
+        zIndices: {
+            modal: 15,
+        },
     },
     media: {
         sm: '(min-width: 640px)',

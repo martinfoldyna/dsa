@@ -56,12 +56,14 @@ export const Link = styled(NextLink, {
     lineHeight: '2.25rem',
     color: '$white',
     textDecoration: 'none',
+
     padding: '1.375rem 0 1.125rem',
     display: 'block',
 });
 
 export const ClientCenterLink = styled('a', {
     width: '100%',
+    fontFamily: '$primary',
 });
 
 export const Button = styled(UIButton, {

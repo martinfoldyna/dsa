@@ -7,6 +7,7 @@ export * from '@radix-ui/react-alert-dialog';
 export const Overlay = styled(RadixAlertDialog.Overlay, {
     position: 'fixed',
     inset: 0,
+    zIndex: '$modal',
 });
 
 export const Content = styled(RadixAlertDialog.Content, {
@@ -21,6 +22,7 @@ export const Content = styled(RadixAlertDialog.Content, {
     justifyContent: 'center',
     textAlign: 'center',
     minHeight: '100vh',
+    zIndex: '$modal',
 
     '@md': {
         maxWidth: 700,

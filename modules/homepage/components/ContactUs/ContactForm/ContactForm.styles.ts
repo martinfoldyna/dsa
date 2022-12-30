@@ -30,12 +30,18 @@ export const FormContent = styled('div', {
 export const Input = styled('input', {
     padding: '0.8125rem 1.25rem',
     border: '1px solid $lightBlueBorder',
+    width: '100%',
+    boxSizing: 'border-box',
 
     '&::placeholder': {
         fontSize: '1rem',
         lineHeight: '1.5rem',
         fontWeight: 300,
         color: '$formPlaceholderText',
+    },
+
+    '@md': {
+        width: 'auto',
     },
 });
 export const Textarea = styled('textarea', {
@@ -44,6 +50,8 @@ export const Textarea = styled('textarea', {
     border: '1px solid $lightBlueBorder',
     padding: '0.8125rem 1rem',
     minHeight: 195,
+    width: '100%',
+    boxSizing: 'border-box',
 
     '&::placeholder': {
         fontSize: '1rem',
@@ -56,6 +64,7 @@ export const Textarea = styled('textarea', {
         gridColumnStart: 1,
         gridColumnEnd: 3,
         minHeight: 231,
+        width: 'auto',
     },
 });
 

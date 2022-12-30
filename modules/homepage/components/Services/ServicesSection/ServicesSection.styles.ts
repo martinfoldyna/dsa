@@ -41,10 +41,6 @@ export const ButtonsContainer = styled('div', {
     display: 'grid',
     gap: '1rem',
     gridTemplateRows: 'repeat(2, 1fr)',
-
-    '@md': {
-        gridTemplateColumns: 262,
-    },
 });
 
 export const ImageContainer = styled('div', {

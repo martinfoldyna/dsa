@@ -1,11 +1,5 @@
 import { styled } from 'stitches.config';
-import {
-    Typography,
-    Button as UIButton,
-    StripesPattern,
-    MobileStripes as MobileStripesIcon,
-    MobileBackdrop as MobileBackdropSVG,
-} from 'modules/ui';
+import { Typography, Button as UIButton, StripesPattern, MobileStripes as MobileStripesIcon } from 'modules/ui';
 import NextImage from 'next/image';
 
 export const Container = styled('div', {
@@ -70,7 +64,7 @@ export const Title = styled('h1', {
     margin: 0,
 
     '@md': {
-        paddingTop: 123,
+        paddingTop: '5rem',
         fontSize: '2.5rem',
         maxWidth: 524,
         width: '100%',

@@ -43,7 +43,6 @@ export const ContactForm = () => {
                 </Styled.FormContent>
                 <Styled.ActionContainer>
                     <Styled.FormItem>
-                        {/* TODO: Add checked checkbox style */}
                         <Styled.CheckboxLabel htmlFor="consent">
                             <Styled.Checkmark />
                             <Styled.Checkbox type="checkbox" id="consent" required />

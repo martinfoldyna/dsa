@@ -6,6 +6,7 @@ export const SectionTitle = styled(DefaultSectionTitle, {
     marginTop: 0,
     marginBottom: '1rem',
     padding: '$mobileContentSidePadding',
+    fontSize: '1.5rem',
 
     '@md': {
         marginBottom: '2.6875rem',

@@ -20,8 +20,18 @@ export const AboutUs = () => (
             </Styled.Description>
         </div>
         <Styled.CardsContainer>
-            <PersonCard imageSrc={jakubImage} name="Jakub Vencovský" role="Jednatel" linkedInHref="#" />
-            <PersonCard imageSrc={martinImage} name="Martin Chalupa" role="Jednatel" linkedInHref="#" />
+            <PersonCard
+                imageSrc={jakubImage}
+                name="Jakub Vencovský"
+                role="Jednatel"
+                linkedInHref="https://www.linkedin.com/in/martin-chalupa-4a3027142/"
+            />
+            <PersonCard
+                imageSrc={martinImage}
+                name="Martin Chalupa"
+                role="Jednatel"
+                linkedInHref="https://www.linkedin.com/in/jakub-vencovsk%C3%BD-2539a5144/"
+            />
         </Styled.CardsContainer>
     </Styled.Container>
 );

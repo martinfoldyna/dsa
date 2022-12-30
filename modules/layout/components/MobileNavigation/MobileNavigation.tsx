@@ -1,19 +1,21 @@
 import * as Portal from '@radix-ui/react-portal';
 import { Fragment } from 'react';
 
-import { Button, CloseIcon } from 'modules/ui';
+import { CloseIcon } from 'modules/ui';
 
 import { navigationItems } from '../../constants';
 import * as Styled from './MobileNavigation.styles';
-import Link from 'next/link';
+import { Poppins } from '@next/font/google';
 
 interface MobileNavigationProps {
     close: () => void;
 }
 
+const poppins = Poppins({ weight: '400', subsets: ['latin'] });
+
 export const MobileNavigation = ({ close }: MobileNavigationProps) => (
     <Portal.Root>
-        <Styled.Container>
+        <Styled.Container className={poppins.className}>
             <div>
                 <Styled.Header>
                     <Styled.Logo currentColor />

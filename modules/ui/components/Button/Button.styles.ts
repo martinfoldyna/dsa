@@ -3,7 +3,6 @@ import { styled } from 'stitches.config';
 export const Button = styled('button', {
     border: 'none',
     padding: '0.75rem 1.625rem',
-    fontFamily: '$primary',
     lineHeight: '1.5rem',
     cursor: 'pointer',
     display: 'flex',

@@ -12,11 +12,12 @@ import { Assets } from './Assets';
 import { AssetsList } from './AssetsList';
 
 export const Services = () => (
-    <Styled.Section id={config.sections.services}>
+    <Styled.Section>
         <SectionTitle>
             Naše <SectionTitleHighlighted>služby</SectionTitleHighlighted>
         </SectionTitle>
-        <Styled.Description lineHeight="large">
+
+        <Styled.Description lineHeight="large" id={config.sections.services}>
             Návrh vhodného řešení v oblasti nemovitostí, investic nebo zabezpečení je pouze naše základní nabídka. Na
             přání klienta můžeme také průběžně ověřovat a korigovat tato řešení až do konce jejich platnosti. Zredukuje
             se tím potenciálně škodlivý vliv změn v úrokových sazbách, na kapitálových trzích nebo v jeho životě. Právě

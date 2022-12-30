@@ -9,6 +9,7 @@ export const Overlay = styled(RadixDialog.Overlay, {
     backgroundColor: '$dialogBackdrop',
     position: 'fixed',
     inset: 0,
+    zIndex: '$modal',
 });
 
 export const Content = styled(RadixDialog.Content, {
@@ -16,6 +17,7 @@ export const Content = styled(RadixDialog.Content, {
     position: 'fixed',
     inset: 0,
     minHeight: '100vh',
+    zIndex: '$modal',
 
     '@md': {
         backgroundColor: '$white',

@@ -1,7 +1,6 @@
-import Link from 'next/link';
-
-import config from 'config';
 import heroImage from 'public/heroImage.png';
+import config from 'config';
+import { scrollToSection } from 'utils';
 
 import * as Styled from './HeroSection.styles';
 
@@ -15,9 +14,7 @@ export const HeroSection = () => (
                     přinášely maximální užitek.
                 </Styled.Title>
                 <Styled.Text>Dojednejte si první nezávaznou konzultaci zdarma.</Styled.Text>
-                <Link href={`#${config.sections.contact}`} passHref>
-                    <Styled.Button>Kontaktujte nás</Styled.Button>
-                </Link>
+                <Styled.Button onClick={() => scrollToSection(config.sections.contact)}>Kontaktujte nás</Styled.Button>
             </Styled.TextContainer>
             <Styled.ImageContainer>
                 <Styled.Image src={heroImage} priority alt="člověk s počítačem v ruce" />

@@ -3,6 +3,7 @@ import Link from 'next/link';
 
 import { Button, Hamburger } from 'modules/ui';
 import config from 'config';
+import { scrollToSection } from 'utils';
 
 import { MobileNavigation } from '../MobileNavigation';
 import { navigationItems } from '../../constants';
@@ -10,27 +11,12 @@ import * as Styled from './Header.styles';
 
 interface HeaderProps {}
 
-const scrollIntoViewBlock: Record<string, ScrollLogicalPosition> = {
-    [config.sections.services]: 'start',
-};
-
 export const Header = ({}: HeaderProps) => {
     const [openMenu, setOpenMenu] = useState(false);
 
-    function scrollToSection(href: string) {
-        const id = href.replace('#', '');
-        const element = document.getElementById(id);
-
-        if (element) {
-            element.scrollIntoView({
-                block: 'center',
-            });
-        }
-    }
-
     return (
         <Styled.Container id={config.sections.top}>
-            <Link href={config.sections.top}>
+            <Link href={`#${config.sections.top}`}>
                 <Styled.Logo />
             </Link>
             <Styled.ContentContainer>

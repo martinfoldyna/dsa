@@ -7,7 +7,6 @@ import { OnlineFile } from '../OnlineFile';
 import { AboutUs } from '../AboutUs';
 import { Partners } from '../Partners';
 import { ContactUs } from '../ContactUs';
-import { ClientSatisfaction } from '../ClientSatisfaction';
 
 export const Homepage = () => (
     <>
@@ -18,7 +17,6 @@ export const Homepage = () => (
         <OnlineFile />
         <AboutUs />
         <Partners />
-        <ClientSatisfaction />
         <ContactUs />
         <Footer />
     </>

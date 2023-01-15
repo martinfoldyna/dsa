@@ -13,4 +13,8 @@ export default {
         fadeIn: 'animate__fadeIn',
         fadeInRight: 'animate__slideInRight',
     },
+    externalLinks: {
+        linkedInMartin: 'https://www.linkedin.com/in/martin-chalupa-4a3027142/',
+        linkedInJakub: 'https://www.linkedin.com/in/jakub-vencovsk%C3%BD-2539a5144/',
+    },
 };

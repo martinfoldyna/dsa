@@ -19,7 +19,7 @@ export const Container = styled('section', {
         margin: '10.75rem auto 9.5rem',
         maxWidth: 1256,
         gap: '6.75rem',
-        padding: '3.75rem 6.75rem 4.5rem',
+        padding: '4.5rem 5.25rem',
     },
 });
 

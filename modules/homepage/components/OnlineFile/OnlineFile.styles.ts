@@ -100,9 +100,9 @@ export const Container = styled('div', {
     '@md': {
         flexDirection: 'row',
         justifyContent: 'space-between',
-        paddingTop: '6.6875rem',
-        paddingBottom: '5.75rem',
-        margin: '12.8125rem auto 0',
+        paddingTop: '4.5rem',
+        paddingBottom: '4.5rem',
+        margin: '8rem auto 0',
     },
 });
 

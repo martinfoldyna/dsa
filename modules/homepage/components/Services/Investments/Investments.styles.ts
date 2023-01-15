@@ -6,7 +6,7 @@ export * from '../ServicesSection';
 
 export const Container = styled(ServicesSection.Container, {
     '@md': {
-        marginTop: '12.5625rem',
+        marginTop: '8rem',
     },
 });
 

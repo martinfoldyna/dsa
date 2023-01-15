@@ -24,13 +24,13 @@ export const AboutUs = () => (
                 imageSrc={jakubImage}
                 name="Jakub Vencovský"
                 role="Jednatel"
-                linkedInHref="https://www.linkedin.com/in/martin-chalupa-4a3027142/"
+                linkedInHref={config.externalLinks.linkedInJakub}
             />
             <PersonCard
                 imageSrc={martinImage}
                 name="Martin Chalupa"
                 role="Jednatel"
-                linkedInHref="https://www.linkedin.com/in/jakub-vencovsk%C3%BD-2539a5144/"
+                linkedInHref={config.externalLinks.linkedInMartin}
             />
         </Styled.CardsContainer>
     </Styled.Container>

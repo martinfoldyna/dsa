@@ -14,7 +14,6 @@ export const Container = styled('header', {
     justifyContent: 'space-between',
     alignItems: 'center',
 
-    backgroundColor: '$white',
     borderBottom: '1px solid $separator',
 
     padding: '0.75rem 1.5rem 1rem',
@@ -22,6 +21,17 @@ export const Container = styled('header', {
     '@md': {
         padding: '1rem 1.5rem',
     },
+});
+
+export const Backdrop = styled('div', {
+    backgroundColor: '#ffffffe8',
+    backdropFilter: 'blur(20px)',
+    position: 'absolute',
+    left: 0,
+    right: 0,
+    bottom: 0,
+    top: 0,
+    zIndex: -1,
 });
 
 export const LinksContainer = styled('div', {

@@ -6,7 +6,7 @@ export const SectionTitle = styled(DefaultSectionTitle, {
     marginTop: 0,
     marginBottom: '1rem',
     padding: '$mobileContentSidePadding',
-    fontSize: '1.5rem',
+    fontSize: '2rem',
 
     '@md': {
         marginBottom: '2.6875rem',
@@ -17,10 +17,10 @@ export const Section = styled('section', {
     maxWidth: 1075,
     width: '100%',
     boxSizing: 'border-box',
-    margin: '1.25rem auto 4.625rem',
+    margin: '3.5rem auto 6rem',
 
     '@md': {
-        margin: '4.5625rem auto 8.375rem',
+        margin: '4.5625rem auto 10rem',
     },
 });
 

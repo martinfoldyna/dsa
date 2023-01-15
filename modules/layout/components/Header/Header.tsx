@@ -16,6 +16,7 @@ export const Header = ({}: HeaderProps) => {
 
     return (
         <Styled.Container id={config.sections.top}>
+            <Styled.Backdrop />
             <Link href={`#${config.sections.top}`}>
                 <Styled.Logo />
             </Link>

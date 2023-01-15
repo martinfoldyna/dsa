@@ -7,7 +7,7 @@ export const Container = styled('div', {
     margin: '4.5rem auto 0',
 
     '@md': {
-        marginTop: '11.25rem',
+        marginTop: '8rem',
     },
 });
 

@@ -12,7 +12,7 @@ export const Container = styled('section', {
     '@lg': {
         justifyContent: 'space-between',
         flexDirection: 'row',
-        margin: '13.5625rem auto 0',
+        margin: '10rem auto 0',
         maxWidth: 1093,
     },
 });

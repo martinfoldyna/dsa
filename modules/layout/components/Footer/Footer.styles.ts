@@ -27,8 +27,8 @@ export const Content = styled('div', {
     paddingTop: '4rem',
 
     '@sm': {
-        paddingTop: '6.5625rem',
-        paddingBottom: '5.0625rem',
+        paddingTop: '5.5rem',
+        paddingBottom: '6rem',
     },
 });
 

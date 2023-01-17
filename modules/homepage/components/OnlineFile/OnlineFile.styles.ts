@@ -16,7 +16,7 @@ export const SectionTitle = styled(DefaultSectionTitle, {
     fontSize: '2rem',
     lineHeight: 1.125,
 
-    '@md': {
+    '@lg': {
         fontSize: '2.5rem',
         lineHeight: 1.5,
     },
@@ -68,9 +68,16 @@ export const DesktopImage = styled(NextImage, {
 
     '@md': {
         display: 'block',
+        width: 420,
+        height: 294,
+        marginTop: '2.5rem',
+        objectFit: 'contain',
+    },
+
+    '@lg': {
         width: 524,
         height: 366,
-        objectFit: 'contain',
+        marginTop: 0,
     },
 });
 
@@ -97,7 +104,7 @@ export const Container = styled('div', {
     padding: '$mobileContentSidePadding',
     paddingTop: '4rem',
 
-    '@md': {
+    '@lg': {
         flexDirection: 'row',
         justifyContent: 'space-between',
         paddingTop: '4.5rem',
@@ -109,7 +116,7 @@ export const Container = styled('div', {
 export const Link = styled('a', {
     zIndex: 3,
 
-    '@md': {
+    '@lg': {
         zIndex: 0,
     },
 });

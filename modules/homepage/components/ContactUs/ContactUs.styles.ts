@@ -32,6 +32,10 @@ export const ContentContainer = styled('div', {
     marginBottom: '1.625rem',
 
     '@md': {
+        marginTop: '1.125rem',
+    },
+
+    '@lg': {
         marginTop: '3.4375rem',
         marginBottom: 0,
     },

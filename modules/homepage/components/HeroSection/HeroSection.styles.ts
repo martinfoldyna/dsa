@@ -134,9 +134,13 @@ export const Stripes = styled(StripesPattern, {
         display: 'block',
         ...StripesBase,
 
-        maxWidth: 608,
+        maxWidth: 480,
         right: -58,
         top: 60,
+    },
+
+    '@lg': {
+        maxWidth: 608,
     },
 });
 

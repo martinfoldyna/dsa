@@ -22,7 +22,8 @@ export const Partners = () => {
     const { emblaRef, scrollTo, selectedIndex } = useEmbla({
         slidesToScroll: 1,
         align: 'start',
-        breakpoints: { [config.media.md]: { active: false } },
+        containScroll: 'trimSnaps',
+        breakpoints: { [config.media.lg]: { active: false } },
     });
 
     return (
@@ -42,7 +43,7 @@ export const Partners = () => {
                 </Carousel.SliderItemsContainer>
             </Carousel.Container>
             <Styled.DotsContainer>
-                <Carousel.Dots length={items.length} selectedIndex={selectedIndex} onClick={scrollTo} />
+                <Carousel.Dots length={items.length - 1} selectedIndex={selectedIndex} onClick={scrollTo} />
             </Styled.DotsContainer>
         </Styled.Container>
     );

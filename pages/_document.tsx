@@ -5,7 +5,7 @@ import { getCssText } from '../stitches.config';
 export default class Document extends NextDocument {
     render() {
         return (
-            <Html lang="en">
+            <Html lang="cs">
                 <Head>
                     <style id="stitches" dangerouslySetInnerHTML={{ __html: getCssText() }} />
                     <title>Digitální správa aktiv</title>

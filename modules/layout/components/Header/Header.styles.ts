@@ -36,8 +36,8 @@ export const Backdrop = styled('div', {
 
 export const LinksContainer = styled('div', {
     display: 'flex',
-    marginRight: '2rem',
-    gap: '2.25rem',
+    marginRight: '1rem',
+    gap: '1.25rem',
 
     '@lg': {
         marginRight: '3.125rem',

@@ -18,6 +18,7 @@ export const ContentTemplate = styled('div', {
     '@md': {
         flexDirection: 'row',
         justifyContent: 'space-between',
+        gap: '2rem',
     },
 });
 
@@ -54,11 +55,19 @@ export const ImageContainer = styled('div', {
     '@md': {
         marginRight: 0,
         marginTop: 0,
+        maxWidth: 380,
+    },
+
+    '@lg': {
+        maxWidth: '100%',
     },
 });
 
 export const TextContent = styled('div', {
     '@md': {
+        marginTop: '3.875rem',
+    },
+    '@lg': {
         marginTop: '5.875rem',
     },
 });

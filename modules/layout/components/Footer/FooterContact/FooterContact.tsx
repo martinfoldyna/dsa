@@ -16,12 +16,12 @@ const contactItems = [
         icon: <Phone />,
         title: 'Telefon',
         listItems: [
-            <span key="martin-tel">
+            <Styled.TelText key="martin-tel">
                 Martin Chalupa: <Styled.Link href="tel:+420725416500">725 416 500</Styled.Link>
-            </span>,
-            <span key="jakub-tel">
+            </Styled.TelText>,
+            <Styled.TelText key="jakub-tel">
                 Jakub Vencovský: <Styled.Link href="tel:+420776886998">776 886 998</Styled.Link>
-            </span>,
+            </Styled.TelText>,
         ],
     },
     {

@@ -5,6 +5,7 @@ export const Container = styled('section', {
         padding: 0,
         display: 'flex',
         justifyContent: 'space-between',
+        gap: '0.75rem',
     },
 });
 
@@ -22,9 +23,23 @@ export const ContainerItem = styled('div', {
     },
 });
 
+export const TelText = styled('span', {
+    display: 'block',
+    marginBottom: '0.5rem',
+    width: '80%',
+
+    '@lg': {
+        display: 'initial',
+    },
+});
+
 export const Link = styled('a', {
     color: 'inherit',
     textDecoration: 'none',
+
+    '@md': {
+        whiteSpace: 'pre',
+    },
 });
 
 export const List = styled('ul', {

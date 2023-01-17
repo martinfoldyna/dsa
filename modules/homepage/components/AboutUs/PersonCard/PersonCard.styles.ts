@@ -7,7 +7,7 @@ export const Card = styled('div', {
     background: 'linear-gradient(261.46deg, #FFFFFF 0%, #FBFDFF 8.97%, #F0F5FF 35.02%)',
     display: 'flex',
 
-    '@md': {
+    '@lg': {
         width: 392,
     },
 });

@@ -34,6 +34,10 @@ export const SliderItem = styled('div', {
     margin: `0 calc(${sliderPaddingLeft} / 2)`,
 
     '@md': {
+        flex: `0 0 calc(33% - ${sliderPaddingLeft})`,
+    },
+
+    '@lg': {
         flex: 'auto',
         display: 'block',
     },

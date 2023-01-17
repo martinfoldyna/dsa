@@ -22,7 +22,7 @@ export const FormContent = styled('div', {
     rowGap: '0.5rem',
     columnGap: '1rem',
 
-    '@md': {
+    '@lg': {
         gridTemplateColumns: '1fr 1fr',
         gridTemplateRows: '50px 1fr',
     },
@@ -40,7 +40,7 @@ export const Input = styled('input', {
         color: '$formPlaceholderText',
     },
 
-    '@md': {
+    '@lg': {
         width: 'auto',
     },
 });
@@ -60,7 +60,7 @@ export const Textarea = styled('textarea', {
         color: '$formPlaceholderText',
     },
 
-    '@md': {
+    '@lg': {
         gridColumnStart: 1,
         gridColumnEnd: 3,
         minHeight: 231,

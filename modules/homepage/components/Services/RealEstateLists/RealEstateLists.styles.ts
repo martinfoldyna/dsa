@@ -46,7 +46,14 @@ export const TitlePill = styled('span', {
 
     '@md': {
         marginTop: 0,
+        marginLeft: '0.5rem',
+        fontSize: '0.875rem',
+    },
+
+    '@lg': {
+        marginTop: 0,
         marginLeft: '1.75rem',
+        fontSize: '1rem',
     },
 });
 

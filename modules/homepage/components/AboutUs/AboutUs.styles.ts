@@ -9,6 +9,10 @@ export const Container = styled('section', {
     margin: '-5.375rem 0 0',
     zIndex: 3,
 
+    '@md': {
+        margin: '5rem 0 0',
+    },
+
     '@lg': {
         justifyContent: 'space-between',
         flexDirection: 'row',
@@ -44,7 +48,8 @@ export const CardsContainer = styled('div', {
     gridTemplateColumns: '1fr',
 
     '@md': {
-        marginTop: '0.6875rem',
+        marginTop: '2rem',
+        gap: '3rem',
         gridTemplateColumns: '1fr 1fr',
     },
 

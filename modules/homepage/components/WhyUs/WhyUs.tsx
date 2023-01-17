@@ -14,7 +14,16 @@ export const WhyUs = () => {
     const { emblaRef, scrollTo, selectedIndex } = useEmbla({
         slidesToScroll: 1,
         align: 'center',
-        breakpoints: { [stitchesConfig.media.md]: { active: false } },
+
+        breakpoints: {
+            [stitchesConfig.media.md]: {
+                align: 'start',
+                containScroll: 'trimSnaps',
+            },
+            [stitchesConfig.media.lg]: {
+                active: false,
+            },
+        },
     });
 
     return (
@@ -23,7 +32,7 @@ export const WhyUs = () => {
                 Proč právě <SectionTitleHighlighted>my?</SectionTitleHighlighted>
             </Styled.SectionTitle>
             <AnimationOnScroll animateIn="animate__fadeIn">
-                <Carousel.Container ref={emblaRef}>
+                <Styled.Container ref={emblaRef}>
                     <Styled.SliderItemsContainer>
                         {advantageItems.map(item => (
                             <Styled.SliderItem key={item.title}>
@@ -31,7 +40,7 @@ export const WhyUs = () => {
                             </Styled.SliderItem>
                         ))}
                     </Styled.SliderItemsContainer>
-                </Carousel.Container>
+                </Styled.Container>
                 <Styled.DotsContainer>
                     <Carousel.Dots length={advantageItems.length} selectedIndex={selectedIndex} onClick={scrollTo} />
                 </Styled.DotsContainer>

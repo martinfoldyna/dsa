@@ -7,7 +7,7 @@ import 'animate.css/animate.min.css';
 
 import { globalStyles } from 'styles/global';
 
-const poppins = Poppins({ weight: '400', subsets: ['latin-ext'] });
+const poppins = Poppins({ weight: '400', subsets: ['latin', 'latin-ext'] });
 
 function MyApp({ Component, pageProps }: AppProps) {
     globalStyles();

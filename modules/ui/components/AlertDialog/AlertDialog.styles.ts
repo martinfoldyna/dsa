@@ -26,6 +26,6 @@ export const Content = styled(RadixAlertDialog.Content, {
 
     '@md': {
         maxWidth: 700,
-        minHeight: 400,
+        minHeight: '$dialogTabletHeight',
     },
 });

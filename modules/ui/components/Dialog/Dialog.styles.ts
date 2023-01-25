@@ -28,7 +28,8 @@ export const Content = styled(RadixDialog.Content, {
 
         width: '100%',
         maxWidth: 700,
-        minHeight: 400,
+        minHeight: '$dialogTabletHeight',
+        height: '$dialogTabletHeight',
     },
 });
 

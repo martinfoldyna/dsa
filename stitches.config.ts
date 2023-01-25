@@ -31,6 +31,7 @@ export const { styled, css, globalCss, keyframes, getCssText, theme, createTheme
         sizes: {
             mobileContentWidth: '347px',
             maxContentWidth: '1041px',
+            dialogTabletHeight: '500px',
         },
         space: {
             mobileContentSidePadding: '0 1.5rem',

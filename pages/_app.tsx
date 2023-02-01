@@ -6,6 +6,8 @@ import 'mapbox-gl/dist/mapbox-gl.css';
 import 'animate.css/animate.min.css';
 
 import { globalStyles } from 'styles/global';
+import Head from 'next/head';
+import React from 'react';
 
 const poppins = Poppins({ weight: '400', subsets: ['latin', 'latin-ext'] });
 
@@ -13,9 +15,14 @@ function MyApp({ Component, pageProps }: AppProps) {
     globalStyles();
 
     return (
-        <main className={poppins.className}>
-            <Component {...pageProps} />
-        </main>
+        <>
+            <Head>
+                <title>Digitální správa aktiv</title>
+            </Head>
+            <main className={poppins.className}>
+                <Component {...pageProps} />
+            </main>
+        </>
     );
 }
 

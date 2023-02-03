@@ -17,7 +17,7 @@ function MyApp({ Component, pageProps }: AppProps) {
     return (
         <>
             <Head>
-                <title>Digitální správa aktiv</title>
+                <title>Dlouhodobá správa aktiv</title>
             </Head>
             <main className={poppins.className}>
                 <Component {...pageProps} />

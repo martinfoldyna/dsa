@@ -5,7 +5,7 @@ export const FooterCopy = () => (
         <Styled.Content>
             <Styled.ContentContainer>
                 <div>
-                    <Styled.Logo currentColor />
+                    <Styled.WhiteLogo />
                 </div>
                 <Styled.Text as="div">
                     <span>

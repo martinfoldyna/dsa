@@ -6,6 +6,7 @@ export * from './Clock';
 export * from './CloseIcon';
 export * from './Hamburger';
 export * from './House';
+export * from './CurrentColorLogo';
 export * from './Logo';
 export * from './Marker';
 export * from './Phone';

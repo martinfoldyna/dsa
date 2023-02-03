@@ -1,11 +1,11 @@
 import NextLink from 'next/link';
 
 import { styled } from 'stitches.config';
-import { Logo as SVGLogo, Button as UIButton } from 'modules/ui';
+import { CurrentColorLogo as SVGWhiteLogo, Button as UIButton } from 'modules/ui';
 
 const sidePadding = '1.5rem';
 
-export const Logo = styled(SVGLogo, {
+export const WhiteLogo = styled(SVGWhiteLogo, {
     width: 106,
     height: 37,
 });

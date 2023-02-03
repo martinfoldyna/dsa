@@ -18,7 +18,7 @@ export const MobileNavigation = ({ close }: MobileNavigationProps) => (
         <Styled.Container className={poppins.className}>
             <div>
                 <Styled.Header>
-                    <Styled.Logo currentColor />
+                    <Styled.WhiteLogo />
                     <CloseIcon onClick={close} />
                 </Styled.Header>
                 <Styled.Separator />

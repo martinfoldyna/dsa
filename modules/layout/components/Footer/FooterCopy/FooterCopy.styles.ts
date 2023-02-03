@@ -1,5 +1,5 @@
 import { styled } from 'stitches.config';
-import { Logo as SVGLogo, Typography } from 'modules/ui';
+import { Logo as SVGLogo, CurrentColorLogo as SVGWhiteLogo, Typography } from 'modules/ui';
 
 export const Container = styled('div', {
     padding: '2.375rem 0 1.25rem',
@@ -28,7 +28,7 @@ export const ContentContainer = styled('div', {
     },
 });
 
-export const Logo = styled(SVGLogo, {
+const logoStyles = {
     marginBottom: '1.5rem',
     height: 39,
     width: 87,
@@ -36,7 +36,11 @@ export const Logo = styled(SVGLogo, {
     '@md': {
         marginBottom: 0,
     },
-});
+};
+
+export const WhiteLogo = styled(SVGWhiteLogo, logoStyles);
+
+export const Logo = styled(SVGLogo, logoStyles);
 
 export const Text = styled(Typography, {
     fontSize: '0.75rem',

@@ -2,20 +2,31 @@
 import type { NextApiRequest, NextApiResponse } from 'next';
 import nodemailer from 'nodemailer';
 import type { Options } from 'nodemailer/lib/mailer';
+import * as process from 'process';
 
-type ResponseData = {
-    success: boolean;
-};
+import { ContactResponseData } from 'types';
 
 type RequestData = {
     email: string;
     phone: string;
     message: string;
+    reCaptchaToken: string;
 };
 
-export default async function handler(req: NextApiRequest, res: NextApiResponse<ResponseData>) {
+export default async function handler(req: NextApiRequest, res: NextApiResponse<ContactResponseData>) {
     try {
         const data = req.body as RequestData;
+
+        const secretKey = process.env.SECRET_KEY;
+
+        const response = await fetch('https://www.google.com/recaptcha/api/siteverify', {
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: `secret=${secretKey}&response=${data.reCaptchaToken}`,
+            method: 'POST',
+        });
+        const reCaptchaData = await response.json();
+
+        if (!reCaptchaData.success) return res.status(403).send({ success: false, message: 'Not verified' });
 
         const transporter = nodemailer.createTransport({
             // @ts-ignore
@@ -41,6 +52,6 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse<
         res.status(200).json({ success: true });
     } catch (err: Error | any) {
         console.log(err);
-        res.status(err.status ?? 500).send(err.message);
+        res.status(err.status ?? 500).send({ success: false, message: err.message });
     }
 }

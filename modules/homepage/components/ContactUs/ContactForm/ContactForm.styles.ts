@@ -1,4 +1,5 @@
 import NextLink from 'next/link';
+import ReactRecaptcha from 'react-google-recaptcha';
 
 import { styled } from 'stitches.config';
 import { Checkmark as CheckmarkIcon } from 'modules/ui';
@@ -130,4 +131,7 @@ export const ActionContainer = styled('div', {
 export const Link = styled(NextLink, {
     color: 'inherit',
     textDecoration: 'underline',
+});
+export const ReCAPTCHA = styled(ReactRecaptcha, {
+    display: 'none',
 });

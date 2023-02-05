@@ -14,6 +14,8 @@ export const Close = styled('button', {
     width: 28,
     height: 28,
 
+    padding: '0 0.375rem',
+
     right: 20,
     top: 18,
 

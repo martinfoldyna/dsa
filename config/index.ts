@@ -16,5 +16,7 @@ export default {
     externalLinks: {
         linkedInMartin: 'https://www.linkedin.com/in/martin-chalupa-4a3027142/',
         linkedInJakub: 'https://www.linkedin.com/in/jakub-vencovsk%C3%BD-2539a5144/',
+        rentCalc: 'https://myform.cz/kvdz4xwoyl',
+        savingsCalc: 'https://myform.cz/cy81el5ibd',
     },
 };

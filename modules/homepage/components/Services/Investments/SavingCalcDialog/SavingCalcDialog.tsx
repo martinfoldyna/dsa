@@ -1,4 +1,5 @@
 import { BarChart, Button, Dialog, Iframe } from 'modules/ui';
+import config from 'config';
 
 export const SavingCalcDialog = () => (
     <Dialog.Root>
@@ -10,7 +11,7 @@ export const SavingCalcDialog = () => (
         <Dialog.Portal>
             <Dialog.Overlay />
             <Dialog.Content>
-                <Iframe src="https://myform.cz/cy81el5ibd" />
+                <Iframe src={config.externalLinks.savingsCalc} />
                 <Dialog.Close withConfirm />
             </Dialog.Content>
         </Dialog.Portal>

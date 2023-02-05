@@ -1,4 +1,5 @@
 import { Button, Calc, Dialog, Iframe } from 'modules/ui';
+import config from 'config';
 
 export const RentCalcDialog = () => (
     <Dialog.Root>
@@ -10,7 +11,7 @@ export const RentCalcDialog = () => (
         <Dialog.Portal>
             <Dialog.Overlay />
             <Dialog.Content>
-                <Iframe src="https://myform.cz/cy81el5ibd" />
+                <Iframe src={config.externalLinks.rentCalc} />
                 <Dialog.Close withConfirm />
             </Dialog.Content>
         </Dialog.Portal>

@@ -22,7 +22,7 @@ const sections = [
             { title: 'Stanovení strategie a ceny' },
             {
                 title: 'Příprava prezentace nemovitosti',
-                buttonHref: 'https://my.matterport.com/show/?m=Uay42B9zUmA',
+                buttonHref: 'https://my.matterport.com/show/?m=Qe9De1WcSm6',
             },
             { title: 'Samotná prezentace a komunikace se zájemci' },
             { title: 'Smluvní dokumentace' },

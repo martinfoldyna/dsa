@@ -60,3 +60,12 @@ export const Copy = styled(Text, {
     marginTop: '2.625rem',
     textAlign: 'center',
 });
+
+export const Link = styled('a', {
+    color: 'inherit',
+    textDecoration: 'underline',
+
+    '&:hover': {
+        opacity: 0.8,
+    },
+});

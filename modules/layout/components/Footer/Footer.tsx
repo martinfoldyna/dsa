@@ -1,10 +1,10 @@
 import * as Styled from './Footer.styles';
 
-import { Typography } from 'modules/ui';
 import { FooterContact } from './FooterContact';
 import Image from 'next/image';
 import { FooterCopy } from './FooterCopy';
 import { Map } from './Map';
+import { PdfLinks } from './PdfLinks';
 
 export const Footer = () => (
     <Styled.Footer id="contact">
@@ -21,6 +21,7 @@ export const Footer = () => (
                     <Image src="/building.png" alt="Rumjancevova 696/3, 46001 Liberec" fill />
                 </Styled.ImageContainer>
             </Styled.TilesContainer>
+            <PdfLinks />
         </Styled.Content>
         <FooterCopy />
     </Styled.Footer>

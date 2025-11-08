@@ -22,3 +22,4 @@ export * from './LinkedIn';
 export * from './QuoteMark';
 export * from './LeftChevron';
 export * from './RightChevron';
+export * from './File';
